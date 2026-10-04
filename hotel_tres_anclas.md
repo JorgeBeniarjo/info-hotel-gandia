@@ -1,5 +1,5 @@
 # Guía de Información: Hotel Tres Anclas (Gandía)
-> Última actualización: 7/13/2026
+> Última actualización: 04/10/2026
 
 ---
 
@@ -49,7 +49,7 @@ En la Playa de Gandia, Carrer de la Valldigna 11, a 100 metros de la Playa Nord.
 ---
 
 ### ¿Cuál es el horario de check-in?
-La entrega de habitación se garantiza entre las 14:00 y las 16:00h. Puede ser antes según disponibilidad. No hay check-in temprano de pago.
+La entrega de habitación se garantiza a partir de las 16:00h. Puede ser antes según disponibilidad. No hay check-in temprano de pago.
 
 ---
 
