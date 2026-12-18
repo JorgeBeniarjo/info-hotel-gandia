@@ -1,5 +1,5 @@
 # Guía de Información: Hotel Tres Anclas (Gandía)
-> Última actualización: 04/10/2026
+> Última actualización: 18/12/2026
 
 ---
 
@@ -409,7 +409,7 @@ Sí.
 ---
 
 ### ¿Hay vigilante nocturno?
-No, pero la recepción está disponible las 24 horas.
+La recepción está atendida las 24 horas: por la noche siempre hay un recepcionista.
 
 ---
 
@@ -499,7 +499,7 @@ Sí, un cajero de La Caixa a poca distancia.
 ---
 
 ### ¿Hay transporte público cercano?
-Sí, parada de la Marina Gandiense (línea 19) que conecta la playa, el puerto y Gandía ciudad.
+Sí, junto al hotel está la parada 19 (Final de Playa) del autobús urbano L2 de La Marina Gandiense, que conecta la playa, el puerto, la estación de tren y el centro de Gandia. Horarios en la app del hotel, en «Cómo moverse».
 
 ---
 
