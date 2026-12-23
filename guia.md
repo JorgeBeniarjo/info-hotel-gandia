@@ -1,5 +1,5 @@
 # Guía del hotel: Hotel Tres Anclas (Gandía)
-> Última actualización: 23/12/2026
+> Última actualización: 24/12/2026
 
 ---
 
@@ -9,12 +9,12 @@ Hotel Tres Anclas | Carrer de la Valldigna 11 | Platja de Gandia 46730 | Tel: +3
 ---
 
 ### [RESUMEN HORARIOS]
-Garantizamos la entrega de las habitaciones a partir de las 16:00h (posible antes según disponibilidad) | Check-out: hasta 12:00h (Late hasta 18:00h: 30€; 45€ del 15/06 al 15/09) | Desayuno: 8:30-10:30h | Comidas: 13:30-15:30h | Cenas: 20:30-22:30h | Piscina exterior: 10:00-20:30h | Centro de Relax: de lunes a sábado 12:00h a 19:00h (sesiones a las 12, 13, 15:00, 16:00, 17:00, 18:00), domingos de 10:00h a 18:00h
+Garantizamos la entrega de las habitaciones a partir de las 16:00h (posible antes según disponibilidad) | Check-out: hasta 12:00h (Late check-out hasta las 18h: 30€ (45€ del 15/06 al 15/09)) | Restaurante: Todos los días: Desayunos 08:30–10:30 · Comidas 13:30–15:30 · Cenas 20:30–22:30 | Cafetería: Todos los días: 10:30–00:00 | Piscina exterior: Todos los días: 10:00–20:30 | Centro de Relax: Lunes a sábado: 12:00–19:00 · Domingo: 10:00–18:00 (Sesiones de 12:00 a 18:00)
 
 ---
 
 ### [RESUMEN PRECIOS CENTRO DE RELAX]
-Acceso adultos (piscina climatizada + sauna + baño turco + jacuzzi + gimnasio): 6€/hora | Niños 3-12 años: 2.50€/hora | Bono 5 accesos individuales: 25€ | Bono 10 accesos (máx. 2 personas): 42€ | Gimnasio suelto: 2.50€/hora | Bono 10 accesos gimnasio (individual): 15€ | Masaje relajante 20 min: 25€ | Masaje intermedio 30 min. 35€ | Masaje descontracturante 40 min: 45€ | Gorro obligatorio (venta: 2€)
+Acceso adultos (piscina climatizada + sauna + baño turco + jacuzzi + gimnasio): 6 €/hora | Niños 3-12 años: 2,50 €/hora | Bono 5 accesos individuales: 25 € | Bono 10 accesos (máx. 2 personas): 42 € | Gimnasio suelto: 2,50 €/hora | Bono 10 accesos gimnasio (individual): 15 € | Masajes: Masaje Relajante (20') 25 € · Masaje Clasico (30') 35 € · Masaje Localizado (40') 45 € | Gorro obligatorio (venta: 2 €)
 
 ---
 
@@ -54,7 +54,7 @@ La entrega de habitación se garantiza a partir de las 16:00h. Puede ser antes s
 ---
 
 ### ¿Cuál es el horario de check-out?
-Hasta las 12:00h. Existe opción de Late Check-Out hasta las 18:00h: 30€ (45€ del 15/06 al 15/09), sujeto a disponibilidad. Se puede pedir desde la app del hotel.
+Hasta las 12:00h. Late check-out hasta las 18h: 30€ (45€ del 15/06 al 15/09), sujeto a disponibilidad. Se puede pedir desde la app del hotel.
 
 ---
 
@@ -64,7 +64,7 @@ Sí.
 ---
 
 ### ¿Cuál es el horario del restaurante buffet?
-Desayuno: 8:30-10:30h | Comidas: 13:30-15:30h | Cenas: 20:30-22:30h. No hay servicio de habitaciones ni desayuno en la habitación.
+Todos los días: Desayunos 08:30–10:30 · Comidas 13:30–15:30 · Cenas 20:30–22:30. No hay servicio de habitaciones ni desayuno en la habitación.
 
 ---
 
@@ -139,47 +139,47 @@ Sí. Para llamar a recepción: pulsar el 9. Para llamar entre habitaciones: pref
 ---
 
 ### ¿Cuál es la tarifa del Centro de Relax?
-Adultos: 6€/hora (incluye piscina climatizada a 26°C, sauna 70-100°C, baño turco 38-48°C y jacuzzi). Niños 3-12 años: 2,50€/hora. Menores de 12 años deben ir acompañados y no se recomienda la sauna ni el baño turco para ellos.
+Adultos: 6 €/hora (incluye piscina climatizada a 26°C, sauna 70-100°C, baño turco 38-48°C y jacuzzi). Niños 3-12 años: 2,50 €/hora. Menores de 12 años deben ir acompañados y no se recomienda la sauna ni el baño turco para ellos.
 
 ---
 
 ### ¿Hay bonos para el Centro de Relax?
-Sí. Bono 5 accesos individuales: 25€. Bono 10 accesos (máx. 2 personas): 42€.
+Sí. Bono 5 accesos individuales: 25 €. Bono 10 accesos (máx. 2 personas): 42 €.
 
 ---
 
 ### ¿Qué precio tiene el gimnasio?
-Acceso suelto: 2,50€/hora. Bono 10 accesos individuales: 15€.
+Acceso suelto: 2,50 €/hora. Bono 10 accesos individuales: 15 €.
 
 ---
 
 ### ¿Qué masajes se ofrecen y a qué precio?
-Masaje relajante: 25€/20 min. Masaje descontracturante: 45€/40 min y masaje intermedio 35€/30 min. Con cita previa. Los masajes se realizan dentro de las instalaciones del Centro de Relax.
+Masaje Relajante (20') 25 € · Masaje Clasico (30') 35 € · Masaje Localizado (40') 45 €. Con cita previa. Los masajes se realizan dentro de las instalaciones del Centro de Relax.
 
 ---
 
 ### ¿Es obligatorio el gorro en la piscina climatizada?
-Sí. Se puede comprar en el hotel por 2€.
+Sí. Se puede comprar en el hotel por 2 €.
 
 ---
 
 ### ¿Se necesita reserva para el Centro de Relax?
-Sí, por aforo limitado de 10 personas. Se recomienda reservar previamente, preferiblemente a través de la app oficial del hotel. Sesiones disponibles a las 10, 11, 12, 17, 18 y 19h.
+Sí, por aforo limitado de 10 personas. Se recomienda reservar previamente, preferiblemente a través de la app oficial del hotel, donde se ven las sesiones libres de cada día.
 
 ---
 
 ### ¿Cuál es el horario del Centro de Relax?
-De martes a sábado: 12:00h a 20:00h y domingos de 10:00h a 18:00h
+Lunes a sábado: 12:00–19:00 · Domingo: 10:00–18:00 (Sesiones de 12:00 a 18:00)
 
 ---
 
 ### ¿Cuál es el horario de la piscina exterior?
-10:00 a 20:30h. No está climatizada. Dispone de hamacas y servicio de camareros en temporada alta. Hay socorrista en temporada alta en horarios concretos.
+Todos los días: 10:00–20:30. No está climatizada. Dispone de hamacas y servicio de camareros en temporada alta. Hay socorrista en temporada alta en horarios concretos.
 
 ---
 
 ### ¿El acceso a la piscina climatizada tiene coste?
-Sí, el Centro de Relax tiene tarifa adicional (6€/hora adulto, 2,50€/hora niño).
+Sí, el Centro de Relax tiene tarifa adicional (6 €/hora adulto, 2,50 €/hora niño).
 
 ---
 
@@ -694,7 +694,7 @@ No. El aforo máximo es de 10 personas.
 ---
 
 ### ¿Cuánto cuestan las pistas de tenis y pádel cuando estén disponibles?
-Tenis: 10€/hora para alojados y 12€/hora para no alojados. Pádel: 18€/90 min para huéspedes y 26€/90 min para no alojados. Actualmente fuera de servicio.
+Pista Pádel Cristal (90 min): alojados 18 €, no alojados 26 € · Pista Tenis Muro (60 min): alojados 10 €, no alojados 12 € · Luz desde las 20:00: +4 €. Actualmente fuera de servicio.
 
 ---
 
