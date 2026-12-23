@@ -9,7 +9,7 @@ Hotel Tres Anclas | Carrer de la Valldigna 11 | Platja de Gandia 46730 | Tel: +3
 ---
 
 ### [RESUMEN HORARIOS]
-Garantizamos la entrega de las habitaciones a partir de las 16:00h (posible antes según disponibilidad) | Check-out: hasta 12:00h (Late check-out hasta las 18h: 30€ (45€ del 15/06 al 15/09)) | Restaurante: Todos los días: Desayunos 08:30–10:30 · Comidas 13:30–15:30 · Cenas 20:30–22:30 | Cafetería: Todos los días: 10:30–00:00 | Piscina exterior: Todos los días: 10:00–20:30 | Centro de Relax: Lunes a sábado: 12:00–19:00 · Domingo: 10:00–18:00 (Sesiones de 12:00 a 18:00)
+Garantizamos la entrega de las habitaciones a partir de las 16:00h (posible antes según disponibilidad) | Check-out: hasta 12:00h (Late check-out hasta las 18h: 30€ (45€ del 15/06 al 15/09)) | Restaurante: Todos los días: Desayunos 08:30–10:30 · Comidas 13:30–15:30 · Cenas 20:30–22:30 | Cafetería: Todos los días: 10:30–00:00 | Piscina exterior: Todos los días: 10:00–20:30 | Centro de Relax: Lunes: 09:00–14:00 · Martes: 09:00–13:00 · Miércoles: 12:00–14:00 · 15:00–19:00 · Jueves: 09:00–14:00 · 15:00–16:00 · Viernes y sábado: 12:00–14:00 · 15:00–19:00 · Domingo: 10:00–14:00 · 15:00–17:00 (Sesiones de 12:00 a 18:00)
 
 ---
 
@@ -169,7 +169,7 @@ Sí, por aforo limitado de 10 personas. Se recomienda reservar previamente, pref
 ---
 
 ### ¿Cuál es el horario del Centro de Relax?
-Lunes a sábado: 12:00–19:00 · Domingo: 10:00–18:00 (Sesiones de 12:00 a 18:00)
+Lunes: 09:00–14:00 · Martes: 09:00–13:00 · Miércoles: 12:00–14:00 · 15:00–19:00 · Jueves: 09:00–14:00 · 15:00–16:00 · Viernes y sábado: 12:00–14:00 · 15:00–19:00 · Domingo: 10:00–14:00 · 15:00–17:00 (Sesiones de 12:00 a 18:00)
 
 ---
 
