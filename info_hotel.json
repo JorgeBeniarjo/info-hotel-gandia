@@ -1,0 +1,910 @@
+{
+  "hotel": "Hotel Tres Anclas (Gandía)",
+  "actualizado": "2026-12-23",
+  "guia": [
+    {
+      "tema": "[DATOS CLAVE DEL HOTEL]",
+      "detalle": "Hotel Tres Anclas | Carrer de la Valldigna 11 | Platja de Gandia 46730 | Tel: +34 962 848 240 (también WhatsApp) | Email: reservas@hoteltresanclas.com | Web: hoteltresanclas.com"
+    },
+    {
+      "tema": "[RESUMEN HORARIOS]",
+      "detalle": "Garantizamos la entrega de las habitaciones a partir de las 16:00h (posible antes según disponibilidad) | Check-out: hasta 12:00h (Late hasta 18:00h: 30€; 45€ del 15/06 al 15/09) | Desayuno: 8:30-10:30h | Comidas: 13:30-15:30h | Cenas: 20:30-22:30h | Piscina exterior: 10:00-20:30h | Centro de Relax: de lunes a sábado 12:00h a 19:00h (sesiones a las 12, 13, 15:00, 16:00, 17:00, 18:00), domingos de 10:00h a 18:00h"
+    },
+    {
+      "tema": "[RESUMEN PRECIOS CENTRO DE RELAX]",
+      "detalle": "Acceso adultos (piscina climatizada + sauna + baño turco + jacuzzi + gimnasio): 6€/hora | Niños 3-12 años: 2.50€/hora | Bono 5 accesos individuales: 25€ | Bono 10 accesos (máx. 2 personas): 42€ | Gimnasio suelto: 2.50€/hora | Bono 10 accesos gimnasio (individual): 15€ | Masaje relajante 20 min: 25€ | Masaje intermedio 30 min. 35€ | Masaje descontracturante 40 min: 45€ | Gorro obligatorio (venta: 2€)"
+    },
+    {
+      "tema": "¿En qué fechas está abierto el hotel?",
+      "detalle": "Temporada del 13 de marzo al 13 de octubre."
+    },
+    {
+      "tema": "¿Cuál es el número de teléfono del hotel?",
+      "detalle": "34 962 848 240, también disponible por WhatsApp."
+    },
+    {
+      "tema": "¿Cuál es el correo electrónico?",
+      "detalle": "reservas@hoteltresanclas.com"
+    },
+    {
+      "tema": "¿Cuál es la web oficial?",
+      "detalle": "https://www.hoteltresanclas.com"
+    },
+    {
+      "tema": "¿Cómo se puede llegar o contactar?",
+      "detalle": "El hotel está en Carrer de la Valldigna 11. Teléfono: +34 962 848 240 (también WhatsApp). Email: reservas@hoteltresanclas.com"
+    },
+    {
+      "tema": "¿Dónde está ubicado el hotel?",
+      "detalle": "En la Playa de Gandia, Carrer de la Valldigna 11, a 100 metros de la Playa Nord."
+    },
+    {
+      "tema": "¿Cuál es el horario de check-in?",
+      "detalle": "La entrega de habitación se garantiza a partir de las 16:00h. Puede ser antes según disponibilidad. No hay check-in temprano de pago."
+    },
+    {
+      "tema": "¿Cuál es el horario de check-out?",
+      "detalle": "Hasta las 12:00h. Existe opción de Late Check-Out hasta las 18:00h: 30€ (45€ del 15/06 al 15/09), sujeto a disponibilidad. Se puede pedir desde la app del hotel."
+    },
+    {
+      "tema": "¿Se puede hacer check-in online?",
+      "detalle": "Sí."
+    },
+    {
+      "tema": "¿Cuál es el horario del restaurante buffet?",
+      "detalle": "Desayuno: 8:30-10:30h | Comidas: 13:30-15:30h | Cenas: 20:30-22:30h. No hay servicio de habitaciones ni desayuno en la habitación."
+    },
+    {
+      "tema": "¿Qué tipos de habitaciones ofrece el hotel?",
+      "detalle": "Habitaciones Dobles Terraza, Habitaciones Dobles Vista Mar, Estudios Familiares y Apartamentos. Todas con terraza privada, TV con Chromecast, aire acondicionado, calefacción, caja fuerte gratuita y secador de pelo."
+    },
+    {
+      "tema": "¿Qué capacidad tiene cada tipo de habitación?",
+      "detalle": "Doble Terraza: máx. 2 adultos + 1 bebé/niño. Doble Vista Mar: máx. 2 adultos + 1 bebé/niño. Estudio Familiar: máx. 3 adultos + 1 bebé (o 2 adultos + 1 niño + 1 bebé). Apartamento: hasta 4 adultos + 1 bebé."
+    },
+    {
+      "tema": "¿Qué edades se consideran bebé y niño?",
+      "detalle": "Bebé: 0-2 años. Niño: 3-12 años. Adulto: 13 años en adelante."
+    },
+    {
+      "tema": "¿Todas las habitaciones tienen nevera?",
+      "detalle": "Si, todas nuestras habitaciones cuentan con nevera."
+    },
+    {
+      "tema": "¿Los Estudios Familiares y Apartamentos tienen cocina?",
+      "detalle": "Sí, cocina americana con nevera, microondas y fogones, equipada con vajilla completa (platos, cubiertos, vasos, olla, sartén, etc.)."
+    },
+    {
+      "tema": "¿Los Apartamentos tienen salón?",
+      "detalle": "Sí. El salón incluye un sofá cama de matrimonio."
+    },
+    {
+      "tema": "¿Se pueden pedir cunas?",
+      "detalle": "Sí, cunas gratuitas bajo petición (el bebé cuenta en la capacidad total de la habitación)."
+    },
+    {
+      "tema": "¿Se pueden pedir camas supletorias?",
+      "detalle": "Sí, abonando la tarifa correspondiente y respetando la ocupación máxima."
+    },
+    {
+      "tema": "¿Tienen todas las habitaciones terraza?",
+      "detalle": "Sí."
+    },
+    {
+      "tema": "¿Se puede pedir cama de matrimonio en las Dobles Terraza?",
+      "detalle": "No tienen cama de matrimonio como tal, pero bajo petición y disponibilidad se puede poner un tope para unir las camas."
+    },
+    {
+      "tema": "¿Se puede pedir cama de matrimonio en las Dobles Vista Mar?",
+      "detalle": "Sí. bajo petición y disponibilidad."
+    },
+    {
+      "tema": "¿Hay habitaciones con plato de ducha?",
+      "detalle": "Hay algunas, pero no se puede garantizar con antelación. Se asigna bajo disponibilidad a la llegada."
+    },
+    {
+      "tema": "¿Hay habitaciones adaptadas para personas con movilidad reducida?",
+      "detalle": "No hay habitaciones específicamente adaptadas."
+    },
+    {
+      "tema": "¿Hay teléfono en las habitaciones?",
+      "detalle": "Sí. Para llamar a recepción: pulsar el 9. Para llamar entre habitaciones: prefijo 2 + número de habitación (excepto planta 10, que es sin prefijo)."
+    },
+    {
+      "tema": "¿Cuál es la tarifa del Centro de Relax?",
+      "detalle": "Adultos: 6€/hora (incluye piscina climatizada a 26°C, sauna 70-100°C, baño turco 38-48°C y jacuzzi). Niños 3-12 años: 2,50€/hora. Menores de 12 años deben ir acompañados y no se recomienda la sauna ni el baño turco para ellos."
+    },
+    {
+      "tema": "¿Hay bonos para el Centro de Relax?",
+      "detalle": "Sí. Bono 5 accesos individuales: 25€. Bono 10 accesos (máx. 2 personas): 42€."
+    },
+    {
+      "tema": "¿Qué precio tiene el gimnasio?",
+      "detalle": "Acceso suelto: 2,50€/hora. Bono 10 accesos individuales: 15€."
+    },
+    {
+      "tema": "¿Qué masajes se ofrecen y a qué precio?",
+      "detalle": "Masaje relajante: 25€/20 min. Masaje descontracturante: 45€/40 min y masaje intermedio 35€/30 min. Con cita previa. Los masajes se realizan dentro de las instalaciones del Centro de Relax."
+    },
+    {
+      "tema": "¿Es obligatorio el gorro en la piscina climatizada?",
+      "detalle": "Sí. Se puede comprar en el hotel por 2€."
+    },
+    {
+      "tema": "¿Se necesita reserva para el Centro de Relax?",
+      "detalle": "Sí, por aforo limitado de 10 personas. Se recomienda reservar previamente, preferiblemente a través de la app oficial del hotel. Sesiones disponibles a las 10, 11, 12, 17, 18 y 19h."
+    },
+    {
+      "tema": "¿Cuál es el horario del Centro de Relax?",
+      "detalle": "De martes a sábado: 12:00h a 20:00h y domingos de 10:00h a 18:00h"
+    },
+    {
+      "tema": "¿Cuál es el horario de la piscina exterior?",
+      "detalle": "10:00 a 20:30h. No está climatizada. Dispone de hamacas y servicio de camareros en temporada alta. Hay socorrista en temporada alta en horarios concretos."
+    },
+    {
+      "tema": "¿El acceso a la piscina climatizada tiene coste?",
+      "detalle": "Sí, el Centro de Relax tiene tarifa adicional (6€/hora adulto, 2,50€/hora niño)."
+    },
+    {
+      "tema": "¿Qué instalaciones deportivas hay?",
+      "detalle": "Gimnasio (de pago), pistas de tenis y pádel."
+    },
+    {
+      "tema": "¿Las pistas deportivas están disponibles?",
+      "detalle": "No. Actualmente están fuera de servicio por mejora en las instalaciones."
+    },
+    {
+      "tema": "¿Cuándo vuelven a estar disponibles las pistas deportivas?",
+      "detalle": "No se ha especificado fecha de reapertura. Consultar con recepción."
+    },
+    {
+      "tema": "¿Qué regímenes alimenticios hay?",
+      "detalle": "Alojamiento y Desayuno, Media Pensión (desayuno + comida O cena, a elegir al hacer el check-in para toda la estancia) y Pensión Completa (desayuno + comida + cena)."
+    },
+    {
+      "tema": "¿Las bebidas están incluidas en el buffet?",
+      "detalle": "No, salvo en promociones especiales de la web oficial."
+    },
+    {
+      "tema": "¿Qué incluye el desayuno buffet?",
+      "detalle": "Fruta, repostería, pan, embutidos, bebidas calientes, zumos. También hay productos sin gluten."
+    },
+    {
+      "tema": "¿Se puede elegir entre comida y cena en media pensión?",
+      "detalle": "No. Hay que elegir al hacer el check-in, o todo comidas o todo cenas para toda la estancia."
+    },
+    {
+      "tema": "¿Qué incluye la pensión completa?",
+      "detalle": "Desayuno, comida y cena. Se puede entrar con comida y salir con desayuno, o entrar con cena y salir con comida."
+    },
+    {
+      "tema": "¿Se puede cambiar el régimen alimenticio durante la estancia?",
+      "detalle": "Sí, pero se cambia para toda la estancia, no para días sueltos."
+    },
+    {
+      "tema": "¿Cuánto cuestan los suplementos de régimen?",
+      "detalle": "De Alojamiento y Desayuno a Media Pensión: adultos 9€/noche, niños 6€/noche. De Media Pensión a Pensión completa: adultos 9€/noche, niños 6€/noche. De Alojamiento y Desayuno a Pensión Completa: adultos 14€/noche, niños 8€/noche."
+    },
+    {
+      "tema": "¿Se ofrecen menús vegetarianos o para celíacos?",
+      "detalle": "No hay menús específicos. Hay información detallada de alérgenos a través de una app-web. El personal puede orientar sobre opciones."
+    },
+    {
+      "tema": "¿Se pueden solicitar picnics?",
+      "detalle": "Sí, solicitándolos antes de las 20:00h del día anterior."
+    },
+    {
+      "tema": "¿Qué hay en el buffet de comidas y cenas?",
+      "detalle": "Platos regionales como paella valenciana y fideuà, entre otros platos internacionales y variados."
+    },
+    {
+      "tema": "¿Se puede llevar comida del buffet a la habitación?",
+      "detalle": "No, salvo en caso de enfermedad."
+    },
+    {
+      "tema": "¿Qué restricciones hay en el restaurante?",
+      "detalle": "En cenas: no se puede entrar con bañador o bikini."
+    },
+    {
+      "tema": "¿Hay desayuno temprano?",
+      "detalle": "Sí. Hay servicio de desayuno frío para huéspedes que salen pronto. Debe solicitarse el día anterior antes de las 20:00h."
+    },
+    {
+      "tema": "¿Se ofrece parking?",
+      "detalle": "Sí. El parking es de pago en general. Gratuito bajo condiciones promocionales en la web oficial."
+    },
+    {
+      "tema": "¿Cuándo es gratuito el parking?",
+      "detalle": "En reservas directas en la web oficial, con un límite de 80 plazas y estas estancias mínimas: Del 13/03 al 19/06: mínimo 3 noches. Del 20/06 al 06/09: mínimo 7 noches. Del 07/09 a fin de temporada: mínimo 3 noches."
+    },
+    {
+      "tema": "¿Hay estacionamiento para coches eléctricos?",
+      "detalle": "Sí. Hay 4 puntos de recarga de 22 Kw. Gratuitos con la promoción de la web oficial, de pago mediante la app Moviltik para el resto."
+    },
+    {
+      "tema": "¿Hay zona de parking cubierta?",
+      "detalle": "Sí."
+    },
+    {
+      "tema": "¿Se puede dejar el coche tras el check-out?",
+      "detalle": "No. El parking debe dejarse libres a las 12:00h, igual que las habitaciones."
+    },
+    {
+      "tema": "¿Se puede reservar plaza de parking con antelación?",
+      "detalle": "Las plazas son por disponibilidad a la llegada. Si está disponible, se añade automáticamente a su reserva si procede la promoción."
+    },
+    {
+      "tema": "¿Qué promociones exclusivas tiene la web oficial?",
+      "detalle": "Cancelación gratuita hasta el día anterior al mediodía, parking gratuito según estancia mínima, agua y vino incluidos en comidas (temporada baja con condiciones), recarga de coche eléctrico gratuita, obsequio de bienvenida (agua en Dobles Terraza y Estudios; agua y vino en Vista Mar y Apartamentos)."
+    },
+    {
+      "tema": "¿Hay descuento por reserva anticipada?",
+      "detalle": "Sí, hasta un 20% reservando con 15 días de antelación (tarifa no reembolsable, estancias de 2 noches o más)."
+    },
+    {
+      "tema": "¿Hay descuento en pensión completa?",
+      "detalle": "Sí, hasta el 15% en estancias de 4 noches o más, pagando el 25% al reservar."
+    },
+    {
+      "tema": "¿Cuándo es válida la promoción de agua y vino gratis?",
+      "detalle": "Solo para estancias de 3 noches consecutivas en media pensión o pensión completa, dentro de estos periodos: del 13/03 al 10/06 (excepto 2-5 de abril y 1-3 de mayo) y del 21/09 hasta fin de temporada."
+    },
+    {
+      "tema": "¿Se puede cancelar una reserva?",
+      "detalle": "Depende de la tarifa. La reserva en la web oficial con tarifa flexible permite cancelación gratuita hasta el día anterior al mediodía. Las tarifas no reembolsables no permiten cancelación ni modificación."
+    },
+    {
+      "tema": "¿Se puede modificar una reserva?",
+      "detalle": "Sí, salvo las tarifas No Reembolsables. Modificar en el apartado 'Mis reservas' de la web, o contactando por teléfono, WhatsApp o email."
+    },
+    {
+      "tema": "¿Las tarifas no reembolsables se pueden cambiar a flexible?",
+      "detalle": "No, no se puede."
+    },
+    {
+      "tema": "¿Qué formas de pago se aceptan?",
+      "detalle": "Tarjetas de crédito (excepto American Express) y efectivo hasta 999,99€."
+    },
+    {
+      "tema": "¿Se admiten mascotas?",
+      "detalle": "No. Excepción: perros guía para personas con discapacidad visual, que tienen derecho legal de acceso."
+    },
+    {
+      "tema": "¿Se permite fumar?",
+      "detalle": "No, está totalmente prohibido en todas las áreas, incluidas las terrazas."
+    },
+    {
+      "tema": "¿El hotel tiene Wi-Fi?",
+      "detalle": "Sí. Gratuito en todas las instalaciones. La señal permite reproducción en Chromecast sin problemas."
+    },
+    {
+      "tema": "¿Hay consigna de equipajes?",
+      "detalle": "Sí, sin límite de tiempo."
+    },
+    {
+      "tema": "¿Se pueden dejar las maletas antes del check-in?",
+      "detalle": "Sí, se pueden enviar con antelación y las guardan."
+    },
+    {
+      "tema": "¿Hay lavandería?",
+      "detalle": "Sí, servicio de lavandería y planchado, con tarifa por prenda."
+    },
+    {
+      "tema": "¿Qué salas de reuniones hay?",
+      "detalle": "Salón Els Marells: 60 personas, con proyector y megafonía. Salón Valencia: 100 personas, con baños independientes y megafonía. Ambos con mesas y sillas. Alquilables con o sin alojamiento. Los grupos alojados suelen tener la sala gratuita, consultar."
+    },
+    {
+      "tema": "¿Se puede celebrar un catering en las salas de reuniones?",
+      "detalle": "Sí, pero solo gestionado por el hotel."
+    },
+    {
+      "tema": "¿Se pueden organizar eventos de empresa?",
+      "detalle": "Sí, en los salones Els Marells y Valencia."
+    },
+    {
+      "tema": "¿Hay área de animación?",
+      "detalle": "Sí. Hay equipo de animación en temporada alta."
+    },
+    {
+      "tema": "¿Qué animación hay para adultos?",
+      "detalle": "Aquagym, waterpolo, aquadance, tenis, pádel, fútbol, música en vivo, shows de magia, bingo y muchas más actividades."
+    },
+    {
+      "tema": "¿Qué animación hay para niños?",
+      "detalle": "MiniClub en temporada alta: talleres de pintura, juegos de agua, papiroflexia, minidisco con las mascotas Bruno y Lola."
+    },
+    {
+      "tema": "¿Hay hamacas en la piscina exterior?",
+      "detalle": "Sí."
+    },
+    {
+      "tema": "¿El hotel tiene ascensores?",
+      "detalle": "Sí, 3 ascensores."
+    },
+    {
+      "tema": "¿Hay recepción 24 horas?",
+      "detalle": "Sí."
+    },
+    {
+      "tema": "¿Hay vigilante nocturno?",
+      "detalle": "La recepción está atendida las 24 horas: por la noche siempre hay un recepcionista."
+    },
+    {
+      "tema": "¿El hotel tiene hora de silencio nocturno?",
+      "detalle": "A partir de las 00:00h debe haber silencio total."
+    },
+    {
+      "tema": "¿Se pueden recibir visitas?",
+      "detalle": "En zonas comunes sí, en habitaciones no."
+    },
+    {
+      "tema": "¿Se pueden imprimir documentos?",
+      "detalle": "Sí, en recepción, enviando previamente el documento por email. Es gratuito."
+    },
+    {
+      "tema": "¿Se puede solicitar servicio de despertador?",
+      "detalle": "Sí."
+    },
+    {
+      "tema": "¿Se pueden pedir almohadas o mantas extra?",
+      "detalle": "Sí. Solicitarlas en recepción."
+    },
+    {
+      "tema": "¿Se pueden pedir toallas de habitación adicionales?",
+      "detalle": "Sí."
+    },
+    {
+      "tema": "¿Qué horario tiene la limpieza de habitaciones?",
+      "detalle": "Diaria, de 8:30 a 16:00h."
+    },
+    {
+      "tema": "¿Se puede solicitar limpieza a horas especiales?",
+      "detalle": "Se puede sugerir en recepción una hora preferida dentro del horario de limpieza (8:30 a 16:00h). Se intenta respetar, pero depende de la carga de trabajo del día, así que no se puede garantizar."
+    },
+    {
+      "tema": "¿Los TV tienen Chromecast?",
+      "detalle": "Sí. Se puede vincular con el dispositivo propio del huésped."
+    },
+    {
+      "tema": "¿Las habitaciones tienen puertas de tarjeta?",
+      "detalle": "Sí. Sistema de cierre contactless."
+    },
+    {
+      "tema": "¿Hay caja fuerte en las habitaciones?",
+      "detalle": "Sí, gratuita. No hay caja fuerte en recepción."
+    },
+    {
+      "tema": "¿Hay bar o cafetería dentro del hotel?",
+      "detalle": "Sí. Hay servicio de camareros en la piscina exterior."
+    },
+    {
+      "tema": "¿Se pueden cursar cargos a la habitación?",
+      "detalle": "No, no se hacen cargos a la habitación."
+    },
+    {
+      "tema": "¿Se puede cambiar moneda en el hotel?",
+      "detalle": "No."
+    },
+    {
+      "tema": "¿Se pueden recibir paquetes o correspondencia?",
+      "detalle": "Sí."
+    },
+    {
+      "tema": "¿Hay farmacia cercana?",
+      "detalle": "Sí, a 5 minutos andando."
+    },
+    {
+      "tema": "¿Hay cajero automático cercano?",
+      "detalle": "Sí, un cajero de La Caixa a poca distancia."
+    },
+    {
+      "tema": "¿Hay transporte público cercano?",
+      "detalle": "Sí, junto al hotel está la parada 19 (Final de Playa) del autobús urbano L2 de La Marina Gandiense, que conecta la playa, el puerto, la estación de tren y el centro de Gandia. Horarios en la app del hotel, en «Cómo moverse»."
+    },
+    {
+      "tema": "¿Qué playas hay cerca del hotel?",
+      "detalle": "Playa Nord (100m, bandera azul, arena blanca, deportes náuticos, chiringuitos, duchas, sombrillas y hamacas de alquiler), L'Ahuir (500m, virgen, con dunas), Venecia y Rafalcaid."
+    },
+    {
+      "tema": "¿El hotel está cerca del centro de Gandía?",
+      "detalle": "A 8,3 km."
+    },
+    {
+      "tema": "¿Se celebra la noche de San Juan en la playa?",
+      "detalle": "Sí, en la Playa Nord de Gandía, junto al hotel."
+    },
+    {
+      "tema": "¿Se puede alquilar coche desde el hotel?",
+      "detalle": "El hotel tiene acuerdo informativo con Rentacar Ducal, pero no alquila directamente."
+    },
+    {
+      "tema": "¿Se pueden hacer actividades acuáticas?",
+      "detalle": "No directamente. Junto al hotel está la empresa Gandia Surf para actividades acuáticas."
+    },
+    {
+      "tema": "¿Se puede hacer excursión a la Ciudad de las Ciencias?",
+      "detalle": "En temporada alta puede haber posibilidad a través de la agencia de viajes de Carrefour en Gandía."
+    },
+    {
+      "tema": "¿El hotel ofrece traslados al aeropuerto?",
+      "detalle": "No. Solo pueden llamar a un taxi."
+    },
+    {
+      "tema": "¿Hay información turística en el hotel?",
+      "detalle": "Sí. Recepción ofrece información en español, inglés y francés."
+    },
+    {
+      "tema": "¿Se pueden comprar entradas a eventos desde el hotel?",
+      "detalle": "No."
+    },
+    {
+      "tema": "¿El hotel tiene programa de fidelidad?",
+      "detalle": "Sí."
+    },
+    {
+      "tema": "¿El hotel tiene peluquería?",
+      "detalle": "No."
+    },
+    {
+      "tema": "¿El hotel tiene guardería o servicio de canguro?",
+      "detalle": "No."
+    },
+    {
+      "tema": "¿Hay sala de lectura o biblioteca?",
+      "detalle": "No."
+    },
+    {
+      "tema": "¿El hotel tiene tienda interna?",
+      "detalle": "No."
+    },
+    {
+      "tema": "¿El hotel ofrece prensa diaria?",
+      "detalle": "No."
+    },
+    {
+      "tema": "¿El hotel facilita adaptadores eléctricos?",
+      "detalle": "No."
+    },
+    {
+      "tema": "¿El hotel tiene servicio de bodas o eventos especiales?",
+      "detalle": "No, excepto el alquiler de salas para reuniones y eventos de empresa."
+    },
+    {
+      "tema": "¿El hotel tiene maletero para objetos de gran tamaño?",
+      "detalle": "Sí, hay un maletero compartido con cámara de seguridad. Se desaconseja dejar objetos de valor."
+    },
+    {
+      "tema": "¿Hay zona para dejar bicicletas?",
+      "detalle": "Sí, hay un espacio habilitado (no exclusivo para bicicletas). También se pueden subir a la habitación."
+    },
+    {
+      "tema": "¿El hotel tiene distintivo de calidad?",
+      "detalle": "Sí, el distintivo SICTED de calidad turística."
+    },
+    {
+      "tema": "¿Se pueden encargar flores o detalles especiales?",
+      "detalle": "Sí, si se gestionan a través de recepción."
+    },
+    {
+      "tema": "¿Se pueden pedir tartas u otros menús especiales?",
+      "detalle": "No."
+    },
+    {
+      "tema": "¿El hotel ofrece paquetes de masajes u otros tratamientos?",
+      "detalle": "No, no hay paquetes especiales."
+    },
+    {
+      "tema": "¿Se puede ascender de categoría de habitación al llegar?",
+      "detalle": "Si hay disponibilidad, con posible recargo."
+    },
+    {
+      "tema": "¿La pensión completa incluye bebidas?",
+      "detalle": "No por defecto. Solo con la promoción específica de agua y vino en temporada baja."
+    },
+    {
+      "tema": "¿Se puede contratar catering externo para eventos en las salas?",
+      "detalle": "No, el catering debe gestionarse a través del hotel."
+    },
+    {
+      "tema": "¿Cuál es el límite de pago en efectivo?",
+      "detalle": "999,99€."
+    },
+    {
+      "tema": "¿Qué hacen si hay urgencia médica?",
+      "detalle": "Llamar al 112."
+    },
+    {
+      "tema": "¿Hay zona infantil en la piscina exterior?",
+      "detalle": "Sí. Hay piscina diferenciada para niños y adultos."
+    },
+    {
+      "tema": "¿Hay soco rrista en la piscina?",
+      "detalle": "Sí, en temporada alta y en horarios concretos."
+    },
+    {
+      "tema": "¿Hay tronas en el restaurante?",
+      "detalle": "Sí."
+    },
+    {
+      "tema": "¿Se puede solicitar menú infantil?",
+      "detalle": "No hay menú infantil específico. El buffet es variado."
+    },
+    {
+      "tema": "¿Hay servicio de desayuno tardío (late breakfast)?",
+      "detalle": "No."
+    },
+    {
+      "tema": "¿Hay minibar en las habitaciones?",
+      "detalle": "Todas nuestras habitaciones cuentan con nevera."
+    },
+    {
+      "tema": "¿Hay máquina de hielo?",
+      "detalle": "No."
+    },
+    {
+      "tema": "¿Se ofrecen amenities en las habitaciones?",
+      "detalle": "Solo un dispensador de gel en la bañera/ducha. En Dobles Vista Mar y Apartamentos se incluye un kit de bienvenida (no se repone)."
+    },
+    {
+      "tema": "¿Hay información sobre alergenos?",
+      "detalle": "Sí. Disponible a través de una app-web del hotel https://www.fichatec.com/public/carta-digital/2033-elmarellssa/"
+    },
+    {
+      "tema": "¿Se puede reservar el Centro de Relax en exclusiva?",
+      "detalle": "No. El aforo máximo es de 10 personas."
+    },
+    {
+      "tema": "¿Cuánto cuestan las pistas de tenis y pádel cuando estén disponibles?",
+      "detalle": "Tenis: 10€/hora para alojados y 12€/hora para no alojados. Pádel: 18€/90 min para huéspedes y 26€/90 min para no alojados. Actualmente fuera de servicio."
+    },
+    {
+      "tema": "¿Donde puedo hacer la reserva?",
+      "detalle": "Para garantizar la máxima seguridad en el tratamiento de tus datos personales y bancarios, cumpliendo estrictamente con la normativa de protección de datos, todas las reservas deben realizarse a través de nuestra web oficial: https://www.hoteltresanclas.com De este modo, tu información sensible queda totalmente protegida en nuestro entorno seguro. No obstante, si tienes cualquier duda durante el proceso o prefieres consultarnos algo sobre nuestras habitaciones o servicios de relax, estamos a tu entera disposición por esta vía o por teléfono. ¡Será un placer ayudarte!"
+    },
+    {
+      "tema": "¿Cuánto se tarda en llegar al hotel desde el aeropuerto más cercano?",
+      "detalle": "El aeropuerto más cercano al Hotel Tres Anclas es el de Valencia (VLC) a unos 75 km (~55 min en coche por AP-7). También puedes llegar en transporte público (Metro + Cercanías). Desde el aeropuerto de Alicante (ALC) el trayecto es de aproximadamente 1h 20 min (115 km)."
+    },
+    {
+      "tema": "¿Dispone de chorros la piscina climatizada que hay en el Centro de Relax?",
+      "detalle": "No, es solo piscina climatizada, sin ningún tipo de chorro."
+    }
+  ],
+  "preguntas_frecuentes": [
+    {
+      "grupo": "Hotel Tres Anclas de la Playa de Gandia",
+      "pregunta": "¿Dónde se encuentra el Hotel Tres Anclas de la Playa de Gandia?",
+      "respuesta": "El hotel está ubicado a solo 150 metros de la Playa Nord de Gandia, en la zona más tranquila de la Playa de Gandia."
+    },
+    {
+      "grupo": "Hotel Tres Anclas de la Playa de Gandia",
+      "pregunta": "¿El hotel ofrece wifi gratuito?",
+      "respuesta": "Sí, el hotel ofrece wifi gratuito en todo el hotel."
+    },
+    {
+      "grupo": "Hotel Tres Anclas de la Playa de Gandia",
+      "pregunta": "¿El hotel admite mascotas?",
+      "respuesta": "No, el hotel no admite mascotas."
+    },
+    {
+      "grupo": "Hotel Tres Anclas de la Playa de Gandia",
+      "pregunta": "¿El hotel cuenta con servicio de consigna para equipajes?",
+      "respuesta": "Sí, el hotel cuenta con un servicio de consigna donde pueden dejar el equipaje el tiempo que necesiten."
+    },
+    {
+      "grupo": "Hotel Tres Anclas de la Playa de Gandia",
+      "pregunta": "¿El hotel ofrece toallas para la playa?",
+      "respuesta": "No, el hotel no ofrece toallas para la playa."
+    },
+    {
+      "grupo": "Hotel Tres Anclas de la Playa de Gandia",
+      "pregunta": "¿Se puede fumar en alguna parte del hotel?",
+      "respuesta": "No, no se puede fumar en ninguna parte del hotel."
+    },
+    {
+      "grupo": "Hotel Tres Anclas de la Playa de Gandia",
+      "pregunta": "¿Hay servicio de lavandería en el hotel?",
+      "respuesta": "Sí, el hotel cuenta con servicio de lavandería."
+    },
+    {
+      "grupo": "Hotel Tres Anclas de la Playa de Gandia",
+      "pregunta": "¿El hotel tiene instalaciones accesibles para personas con movilidad reducida?",
+      "respuesta": "Sí, las instalaciones del hotel son accesibles, pero no hay habitaciones específicamente adaptadas."
+    },
+    {
+      "grupo": "Hotel Tres Anclas de la Playa de Gandia",
+      "pregunta": "¿Cuáles son las horas de check in?",
+      "respuesta": "El Check In se puede realizar en cualquier momento, pero la entrega de las habitaciones se garantizan a partir de las 16h."
+    },
+    {
+      "grupo": "Hotel Tres Anclas de la Playa de Gandia",
+      "pregunta": "¿Cuáles son las horas de check out? ¿Se puede salir más tarde de las habitaciones?",
+      "respuesta": "El check out es máximo a las 12h. Disponemos del servicio de Late Check Out bajo disponibilidad, por 30 € (45 € del 15 de junio al 15 de septiembre) le permite dejar la habitación hasta las 18h."
+    },
+    {
+      "grupo": "Nuestros tipos de habitaciones",
+      "pregunta": "¿Cuántos tipos de habitaciones ofrece el Hotel Tres Anclas?",
+      "respuesta": "El hotel ofrece habitaciones dobles terraza, habitaciones dobles vista mar con terraza, habitaciones tipo estudio familiar con terraza y habitaciones tipo apartamento con terraza."
+    },
+    {
+      "grupo": "Nuestros tipos de habitaciones",
+      "pregunta": "¿Qué comodidades incluyen todas las habitaciones?",
+      "respuesta": "Todas las habitaciones disponen de terraza, TV con Chromecast, calefacción, aire acondicionado, Wi-Fi gratuito y caja fuerte."
+    },
+    {
+      "grupo": "Nuestros tipos de habitaciones",
+      "pregunta": "¿Las habitaciones tienen nevera?",
+      "respuesta": "Las habitaciones dobles con vistas al mar y con terraza están equipadas con mini-nevera, mientras que los estudios familiares y los apartamentos disponen de nevera."
+    },
+    {
+      "grupo": "Nuestros tipos de habitaciones",
+      "pregunta": "¿Hay cunas disponibles para bebés?",
+      "respuesta": "Sí, se pueden solicitar cunas para bebés, las cuales son gratuitas. Hay que tener en cuenta que aun siendo gratuitas, el bebé ocupa por lo que dependiendo de la cantidad de personas, tendrá que ser un tipo u otro de habitación."
+    },
+    {
+      "grupo": "Nuestros tipos de habitaciones",
+      "pregunta": "¿Se puede solicitar una cama supletoria para niños?",
+      "respuesta": "Sí, se puede solicitar una cama supletoria para niños en las habitaciones dobles terraza y vista mar, abonando la tarifa correspondiente y respetando la ocupación máxima de cada tipo de habitación."
+    },
+    {
+      "grupo": "Nuestros tipos de habitaciones",
+      "pregunta": "¿Las habitaciones cuentan con caja fuerte?",
+      "respuesta": "Sí, todas las habitaciones cuentan con caja fuerte electrónica gratuita."
+    },
+    {
+      "grupo": "Nuestros tipos de habitaciones",
+      "pregunta": "¿El hotel ofrece habitaciones conectadas?",
+      "respuesta": "No, el hotel no dispone de habitaciones conectadas."
+    },
+    {
+      "grupo": "Nuestros tipos de habitaciones",
+      "pregunta": "¿Hay habitaciones adaptadas para personas con movilidad reducida?",
+      "respuesta": "No, el hotel no dispone de habitaciones adaptadas para personas con movilidad reducida. Únicamente algunas con plato de ducha y que no se pueden garantizar."
+    },
+    {
+      "grupo": "Nuestros tipos de habitaciones",
+      "pregunta": "¿Las habitaciones cuentan con cocina?",
+      "respuesta": "Los apartamentos y los estudios familiares disponen de una cocina americana equipada con nevera, microondas, fogones eléctricos y utensilios de cocina."
+    },
+    {
+      "grupo": "Nuestros tipos de habitaciones",
+      "pregunta": "¿En qué horario se realiza la limpieza de las habitaciones?",
+      "respuesta": "La limpieza de las habitaciones en el Hotel Tres Anclas se realiza diariamente entre las 8:30h y las 16:00h. Si prefieres una hora concreta, puedes sugerirla en recepción: haremos lo posible por tenerla en cuenta, aunque depende de la carga de trabajo del día y no se puede garantizar."
+    },
+    {
+      "grupo": "Nuestros tipos de habitaciones",
+      "pregunta": "¿A qué hora va a estar disponible la habitación?",
+      "respuesta": "En el Hotel Tres Anclas garantizamos la disponibilidad de las habitaciones a partir de las 16:00h (antes, si está lista, según disponibilidad). Sin embargo, de acuerdo con la normativa de la Comunitat Valenciana, recogida en el Artículo 12, punto 4, de la Ley de Turismo:\"Los establecimientos de alojamiento de régimen hotelero deberán tener a disposición de los clientes las unidades de alojamiento a partir de las 16:00 horas, salvo pacto en contrario, entendiéndose que la jornada finaliza a las 12:00 horas. En otros establecimientos de alojamiento, el derecho de ocupación del alojamiento comienza a las 17:00 horas del primer día y termina a las 10:00 horas del último día de estancia, salvo acuerdo en contrario.\""
+    },
+    {
+      "grupo": "Reservas y tarifas en el Hotel Tres Anclas",
+      "pregunta": "¿Cuáles son los tipos de régimen disponibles para reservar?",
+      "respuesta": "Se puede reservar con Alojamiento y Desayuno, Media Pensión (comidas o cenas, a elegir al entrar) y Pensión Completa (entrando con comida y saliendo con desayuno, o entrando con cena y saliendo con comida)."
+    },
+    {
+      "grupo": "Reservas y tarifas en el Hotel Tres Anclas",
+      "pregunta": "¿Qué incluye la media pensión?",
+      "respuesta": "La media pensión incluye desayuno y una comida principal (puede ser comida o cena, a elegir al entrar)."
+    },
+    {
+      "grupo": "Reservas y tarifas en el Hotel Tres Anclas",
+      "pregunta": "¿Qué incluye la pensión completa?",
+      "respuesta": "La pensión completa incluye desayuno, comida y cena. Se puede optar por entrar con la comida y salir con el desayuno, o entrar con la cena y salir con la comida."
+    },
+    {
+      "grupo": "Reservas y tarifas en el Hotel Tres Anclas",
+      "pregunta": "¿Cómo se puede modificar una reserva?",
+      "respuesta": "Para modificar una reserva, debes contactar directamente con el hotel a través del número de contacto 962848240, mediante WhatsApp a este mismo número o en el correo electrónico de reservas reservas@hoteltresanclas.com"
+    },
+    {
+      "grupo": "Reservas y tarifas en el Hotel Tres Anclas",
+      "pregunta": "¿Las bebidas están incluidas en las comidas?",
+      "respuesta": "Las bebidas no están incluidas a menos que se reserve directamente en la web del hotel, donde se puede obtener agua y vino gratis en todas las comidas si se cumplen ciertas condiciones."
+    },
+    {
+      "grupo": "Servicios en el Hotel Tres Anclas",
+      "pregunta": "¿Qué servicios de restauración ofrece el hotel?",
+      "respuesta": "El hotel ofrece un completo buffet internacional para desayuno, almuerzo y cena, con opciones para vegetarianos, celíacos y diabéticos. Además, se pueden solicitar picnic para llevar, solicitándolo antes de las 20h del día anterior."
+    },
+    {
+      "grupo": "Servicios en el Hotel Tres Anclas",
+      "pregunta": "¿Puedo solicitar un picnic, un desayuno frío o una cena fría si no puedo asistir al restaurante en su horario habitual?",
+      "respuesta": "Sí, el hotel ofrece diversas alternativas para los huéspedes que, por motivos de excursiones o viajes, no puedan acudir al buffet:\n- **Picnics:** Puede solicitar un picnic para llevar en sustitución de su almuerzo o de su cena.\n- **Desayuno frío:** Disponemos de un servicio de desayuno temprano para aquellos clientes que deban abandonar el hotel antes de la apertura del buffet (08:30 h).\n- **Cena fría:** Si tiene previsto llegar después del horario de cierre del restaurante (22:30 h), puede solicitarnos que se le prepare una cena fría.\n- **Requisito indispensable:** Para garantizar la disponibilidad de cualquiera de estos servicios, es **obligatorio realizar la petición en recepción antes de las 20:00 h del día anterior**"
+    },
+    {
+      "grupo": "Servicios en el Hotel Tres Anclas",
+      "pregunta": "¿Existe un código de vestimenta en el restaurante del hotel?",
+      "respuesta": "Sí, en nuestro restaurante es necesario seguir un código de vestimenta adecuado para las cenas. No se permite el acceso a caballeros con camisetas sin mangas ni a caballeros o señoras con ropa de baño. Recomendamos a nuestros huéspedes vestir de manera informal, pero apropiada, para disfrutar de una experiencia agradable. Esta norma tiene como objetivo mantener un ambiente confortable y respetuoso para todos los comensales."
+    },
+    {
+      "grupo": "Servicios en el Hotel Tres Anclas",
+      "pregunta": "¿Qué servicios de bienestar y relax están disponibles?",
+      "respuesta": "El hotel dispone de un centro de relax con piscina climatizada, sauna, jacuzzi y masajes. Puedes consultar todos nuestros servicios en la sección de Bienestar y Deporte (https://www.hoteltresanclas.com/es/servicios/bienestar-y-deporte)."
+    },
+    {
+      "grupo": "Servicios en el Hotel Tres Anclas",
+      "pregunta": "¿Qué instalaciones deportivas ofrece el hotel?",
+      "respuesta": "El hotel cuenta con gimnasio, piscina exterior, pistas de tenis y pádel. Puedes consultar todas nuestras actividades deportivas en la sección de Bienestar y Deporte (https://www.hoteltresanclas.com/es/servicios/bienestar-y-deporte)."
+    },
+    {
+      "grupo": "Servicios en el Hotel Tres Anclas",
+      "pregunta": "¿Qué otros servicios están disponibles?",
+      "respuesta": "El hotel ofrece recepción 24 horas, información turística, lavandería, sala de conferencias, peluquería, y cargadores para coches eléctricos."
+    },
+    {
+      "grupo": "Servicios en el Hotel Tres Anclas",
+      "pregunta": "¿El hotel tiene piscina exterior?",
+      "respuesta": "Sí, el hotel tiene una piscina exterior para adultos y otra para niños. El horario es de 10:00h a 20:30h."
+    },
+    {
+      "grupo": "Servicios en el Hotel Tres Anclas",
+      "pregunta": "¿El hotel ofrece servicios de impresión?",
+      "respuesta": "Sí, el hotel ofrece servicios de impresión solicitándolo en nuestra recepción."
+    },
+    {
+      "grupo": "Servicios en el Hotel Tres Anclas",
+      "pregunta": "¿Hay un cajero automático en el hotel?",
+      "respuesta": "No, pero hay un cajero automático disponible de la Caixa a poca distancia del hotel."
+    },
+    {
+      "grupo": "Servicios en el Hotel Tres Anclas",
+      "pregunta": "¿Qué tipo de actividades de animación ofrece el hotel?",
+      "respuesta": "El hotel ofrece actividades diurnas y nocturnas para todas las edades, como aquagym, aquadance, waterpolo, tenis, pádel, fútbol, bingo, música en vivo, shows de magia, y más."
+    },
+    {
+      "grupo": "Servicios en el Hotel Tres Anclas",
+      "pregunta": "¿Hay animación específica para niños?",
+      "respuesta": "Sí, el Miniclub organiza actividades para niños de lunes a domingo, incluyendo papiroflexia, juegos de agua, talleres de pintura, y minidisco con las mascotas Bruno y Lola. Todo ello en temporada alta."
+    },
+    {
+      "grupo": "Servicios en el Hotel Tres Anclas",
+      "pregunta": "¿Dispone el hotel de peluquería?",
+      "respuesta": "Sí, el hotel dispone de un salón de belleza."
+    },
+    {
+      "grupo": "Salones en el Hotel Tres Anclas",
+      "pregunta": "¿Qué salones están disponibles para eventos?",
+      "respuesta": "El hotel ofrece dos salones: Salón Els Marells con capacidad para 60 personas y Salón Valencia con capacidad para 100 personas."
+    },
+    {
+      "grupo": "Salones en el Hotel Tres Anclas",
+      "pregunta": "¿Qué servicios incluyen los salones?",
+      "respuesta": "Solo el salón Els Marells incluye proyector, y ambos, megafonía, mesas y sillas. El Salón Valencia también cuenta con baños independientes."
+    },
+    {
+      "grupo": "Salones en el Hotel Tres Anclas",
+      "pregunta": "¿Se pueden alquilar los salones sin alojamiento?",
+      "respuesta": "Sí, los salones se pueden alquilar junto con una estancia o de forma independiente."
+    }
+  ],
+  "reglamento": {
+    "titulo": "Reglamento de Régimen Interior",
+    "cabecera": "HOTEL TRES ANCLAS · H *** — MODALIDAD PLAYA",
+    "registro": "CV H00858 V",
+    "revisado": "23/12/2026",
+    "apartados": [
+      {
+        "titulo": "DISPOSICIONES GENERALES",
+        "texto": "Toda persona que acceda a **HOTEL TRES ANCLAS** está obligada a cumplir las disposiciones de este reglamento, así como las contenidas en la Ley 15/2018, de 7 de junio, de la Generalitat, de Turismo, Ocio y Hospitalidad de la Comunitat Valenciana [2018/5692], y en el Decreto 10/2021, de 22 de enero, del Consell.",
+        "subapartados": []
+      },
+      {
+        "titulo": "RECEPCIÓN",
+        "texto": "",
+        "subapartados": [
+          {
+            "titulo": "Registro de entrada",
+            "texto": "- Toda persona a partir de 14 años (edad incluida) que se aloje deberá firmar un parte de entrada, exhibiendo documento nacional de identidad o pasaporte, según establece el Decreto 1513/1959 de 18 de agosto y el Decreto 47/2004, de 13 de febrero, de la Generalitat Valenciana, sobre el control y registro de las personas que se alojan en establecimientos turísticos. Así como firmar el correspondiente parte de entrada de viajeros según Orden Int./1922/2003, regulado por la Ley 15/2018, de la Generalitat Valenciana, de Turismo, Ocio y Hospitalidad, sobre libros de registro y partes de entrada de viajeros en establecimientos de hostelería.\n- La aplicación de descuentos de niños, en cualquier modalidad de pago, está sujeta a la acreditación de edad a la llegada al hotel, mediante presentación de uno de los documentos ORIGINALES siguientes: DNI, Libro de familia o pasaporte. En caso de no poder presentar acreditación a la llegada, se cobrará el importe correspondiente como adulto.\n- Conforme al artículo 12, apartado 4, del Decreto 10/2021, de 22 de enero, del Consell, \"los establecimientos de alojamiento de régimen hotelero, salvo pacto en contrario, deberán tener a disposición de los clientes las unidades de alojamiento a partir de las 16.00 horas, entendiéndose que la jornada termina a las 12.00 horas\".\n- A su llegada, el cliente deberá firmar mediante el pad de firma, de manera digitalizada, el documento de admisión y registro de viajeros y demás información, según el artículo 14.2 del Decreto 47/2004 y la Ley 15/2018.\n- En la entrada se le explicará e informará de su régimen de pensión, su unidad de alojamiento y demás información según el artículo 14.2 del Decreto 47/2004.\n- Conforme al artículo 5 del Decreto 10/2021, de 22 de enero, el acceso al establecimiento es libre, sin restricciones previas; no obstante, la dirección podrá invitar a abandonar las instalaciones (previo abono de lo consumido) a las personas que, por su comportamiento, incumplan lo dispuesto en este reglamento y pretendan permanecer en el establecimiento con una finalidad distinta al uso normal de sus servicios.\n- La condición de usuario turístico se adquiere al firmar el preceptivo documento de admisión inmediatamente después de acceder al establecimiento.\n- La pulsera entregada a su llegada es personal e intransferible y acredita que es huésped del hotel. Deberá llevarla puesta durante su estancia."
+          },
+          {
+            "titulo": "Fianza y garantía de daños",
+            "texto": "- Para cubrir posibles daños, desperfectos o limpieza extraordinaria, en el momento del check-in el hotel podrá solicitar una fianza mediante preautorización de tarjeta de crédito o efectivo. Este importe se libera íntegramente a la salida si no hay incidencias."
+          },
+          {
+            "titulo": "Videovigilancia",
+            "texto": "- Este establecimiento dispone de cámaras de videovigilancia en zonas comunes, con fines de seguridad. Puede ejercer sus derechos de acceso, rectificación, supresión y demás derechos reconocidos por la normativa de protección de datos dirigiéndose a protecciondedatos@hoteltresanclas.com."
+          }
+        ]
+      },
+      {
+        "titulo": "FACTURACIÓN, TARIFAS Y ESTANCIA",
+        "texto": "- Las tarifas de precios están a disposición del cliente en recepción. En los demás puntos de venta también podrá encontrarse la información sobre tarifas de los distintos servicios y productos ofrecidos.\n- El cliente deberá abonar el importe de los servicios contratados en el momento de la presentación de la factura o en las condiciones pactadas.\n- La recepción podrá solicitar, en el momento del registro, una tarjeta de crédito por reserva como garantía para cubrir cualquier cargo extra que se realice durante la estancia.\n- Si el cliente tiene contratada su estancia y servicios a través de una agencia con la que el hotel no tiene crédito, y su reserva no ha sido abonada previamente a su llegada, el hotel se reserva el derecho de admisión, salvo que el cliente garantice el pago mediante tarjeta de crédito o efectivo.\n- Con independencia de que se haya pactado o no el abono por adelantado de la estancia, el establecimiento podrá exigir, en cualquier momento, previa presentación de la correspondiente factura, el abono de los servicios prestados.\n- El importe de la estancia se abona en el momento de la entrada. Si durante la estancia se generan cargos pendientes de abono (por ejemplo, consumos en restaurante u otros servicios), el hotel podrá cargarlos a la tarjeta facilitada como garantía el día previo a la salida del cliente.\n- No se aceptan talones ni cheques personales.\n- Este establecimiento tiene hojas de reclamaciones a disposición de los clientes que las soliciten.",
+        "subapartados": []
+      },
+      {
+        "titulo": "HABITACIONES",
+        "texto": "- La hora máxima de salida de la habitación es a las 12:00 h del mediodía. En caso de no cumplir esta norma, se podrá cargar un día más de estancia, según el artículo 12 del Decreto 10/2021 de 22 de enero. Si desea ampliar su estancia, deberá comunicarlo en recepción con antelación; se le informará de las tarifas de late check out.",
+        "subapartados": [
+          {
+            "titulo": "Daños y limpieza extraordinaria",
+            "texto": "El cliente es responsable de los daños o desperfectos causados en la habitación o instalaciones por un uso indebido o negligente, así como de la limpieza extraordinaria que resulte necesaria más allá del uso normal. El importe se acreditará mediante presupuesto o factura y podrá cargarse a la tarjeta facilitada como garantía o reclamarse posteriormente. El hotel se reserva el derecho a llevar a cabo las acciones pertinentes por los desperfectos o roturas que se produzcan en el contenido o continente de las habitaciones, así como en las instalaciones del hotel, producidos por el propio huésped."
+          },
+          {
+            "titulo": "Limpieza de habitaciones",
+            "texto": "Por motivos de higiene y salubridad, el personal de limpieza accederá a la habitación al menos una vez cada 3 días, aunque el cliente no lo solicite. Se avisará previamente cuando sea posible. Si al acceder la habitación presenta un nivel de suciedad extraordinario, el hotel podrá repercutir el coste de la limpieza especial necesaria. La limpieza ordinaria de la habitación se realiza diariamente en el horario de 8:30 a 16:00 h."
+          },
+          {
+            "titulo": "Prohibido fumar",
+            "texto": "En virtud de la Ley 28/2005, de 26 de diciembre, de medidas sanitarias frente al tabaquismo, ESTÁ PROHIBIDO FUMAR EN TODO EL ESTABLECIMIENTO, incluidas las habitaciones y sus terrazas. El uso de cigarros, cigarrillos electrónicos y cualquier otro dispositivo para fumar no está permitido en el interior. Fumar en la habitación conllevará una tarifa de limpieza especial de 150 €."
+          },
+          {
+            "titulo": "Objetos de valor",
+            "texto": "El hotel dispone de caja fuerte en las habitaciones para la custodia de objetos de valor, servicio gratuito. El establecimiento no se hace responsable de los objetos de valor no depositados en la caja fuerte, ni de los objetos personales que no estén controlados por el cliente en zonas comunes, restaurante, piscina, parking, etc., conforme a lo establecido legalmente (art. 1783 y ss. del Código Civil)."
+          },
+          {
+            "titulo": "Objetos olvidados",
+            "texto": "Los objetos olvidados en la habitación tras el check-out se conservarán en el hotel durante 30 días. Pasado ese plazo sin que sean reclamados, se procederá a su donación o eliminación conforme a criterios de higiene y espacio."
+          },
+          {
+            "titulo": "Toallas",
+            "texto": "Las toallas de las habitaciones son de uso exclusivo en las mismas. Por razones de estética, se ruega no tender las toallas en la terraza de la habitación."
+          },
+          {
+            "titulo": "Convivencia y descanso",
+            "texto": "Somos un hotel familiar y queremos que todos descansen. Por respeto a los demás huéspedes, se ruega controlar el volumen de la televisión y guardar silencio en pasillos y habitaciones a partir de las 00:00 h. No están permitidas las fiestas ni un número de ocupantes superior al contratado por habitación."
+          },
+          {
+            "titulo": "Menores",
+            "texto": "Los padres, madres o tutores son responsables de la conducta, seguridad y supervisión de los menores a su cargo durante toda la estancia. Por seguridad, no permita que sus hijos utilicen los ascensores si no van acompañados de un adulto."
+          }
+        ]
+      },
+      {
+        "titulo": "RESTAURANTE",
+        "texto": "- La pulsera entregada a su llegada indica el comedor/turno que le corresponde y deberá llevarse puesta para acceder al servicio de restaurante.\n- Para acceder al restaurante/comedor es obligatorio el uso de vestimenta adecuada. No se permite la entrada sin calzado, sin camisa o camiseta, en traje de baño, ni mojado.\n- Si por razones de salud necesita seguir una dieta especial, puede hablar con el responsable de recepción o cocina para coordinarlo.\n- No está permitido introducir o sacar alimentos o bebidas del restaurante; en caso de hacerlo, el hotel podrá facturarlos como extras.",
+        "subapartados": []
+      },
+      {
+        "titulo": "PISCINA",
+        "texto": "- Las toallas de la habitación son de uso exclusivo en la misma y no pueden utilizarse en la piscina\n- Como usuario de la piscina, deberá seguir las instrucciones del personal y respetar las siguientes normas:\n   1. Evite entrar en la zona de baño con calzado o ropa de calle.\n   2. Utilice la ducha antes de la inmersión.\n   3. No arroje ni abandone desperdicios en la zona de piscina; utilice las papeleras.\n   4. No utilice envases o utensilios de vidrio en el recinto de la piscina.\n   5. Está prohibido fumar en la zona de piscina.\n   6. No utilice colchonetas, balones u otros objetos que puedan molestar a otros huéspedes\n   7. Está terminantemente prohibido tirarse de cabeza. El establecimiento declina toda responsabilidad por el incumplimiento de esta norma.\n   8. Está prohibido el uso de la piscina en caso de padecer enfermedad transmisible.\n   9. Los niños deben estar vigilados en todo momento por un adulto responsable.\n   10. Por respeto y convivencia, no está permitido el uso de aparatos de música o dispositivos que puedan interferir el descanso de otros huéspedes.\n   11. El horario de piscina es de 10:00 a 20:30 h. Fuera de ese horario, el establecimiento no se hace responsable de posibles afecciones derivadas de su uso, debido a los procesos de limpieza y desinfección en horario de cierre.\n   12. No está permitido reservar hamacas dejando toallas u objetos personales sin ocuparlas. Si el personal detecta una hamaca desatendida, retirará dichos objetos y los llevará a recepción, donde el cliente podrá recogerlos.\n   13. Las instalaciones de piscina son de uso exclusivo de los huéspedes alojados en el establecimiento.",
+        "subapartados": []
+      },
+      {
+        "titulo": "PARKING",
+        "texto": "- El hotel dispone de una zona de parking con plazas limitadas para huéspedes. Las tarifas están a disposición en recepción.\n- El hotel no se hace responsable de los desperfectos ocasionados en los vehículos aparcados que no sean producidos por averías o desperfectos del propio parking.\n- Todo vehículo estacionado deberá contar con la identificación correspondiente en recepción; en caso de no poder identificarse, el hotel podrá solicitar su retirada a la autoridad competente, sin hacerse cargo de los gastos derivados.\n- La plaza de parking debe dejarse libre antes de las 12:00 h, igual que la habitación. De lo contrario, se aplicará un suplemento de 50 €.",
+        "subapartados": []
+      },
+      {
+        "titulo": "VARIOS",
+        "texto": "- Este establecimiento no admite mascotas, salvo perros guía u otros animales de asistencia, conforme a la Ley 12/2002, de 10 de abril, de la Generalitat, sobre perros de asistencia a personas con discapacidades.\n- Para una mejor convivencia y respeto al descanso de los demás huéspedes, no está permitido el uso de balones u otros elementos de juego en las zonas comunes del establecimiento.\n- El establecimiento no se hace responsable de accidentes o incidentes derivados de un uso indebido de sus instalaciones.\n- Por seguridad, no camine descalzo o con los pies mojados en el interior del hotel.",
+        "subapartados": []
+      },
+      {
+        "titulo": "NORMAS PREVENTIVAS CONTRA INCENDIOS",
+        "texto": "- No está permitida la utilización de aparatos de calefacción no autorizados en las habitaciones.\n- Queda prohibido el transporte o uso de objetos o líquidos inflamables.\n- No manipule la instalación eléctrica.\n- Está prohibido fumar en todo el establecimiento (Ley 28/2005, de 26 de diciembre).\n- Queda prohibido arrojar colillas en papeleras o por las ventanas.",
+        "subapartados": []
+      },
+      {
+        "titulo": "DERECHO DE ADMISIÓN Y RESOLUCIÓN DEL CONTRATO",
+        "texto": "Conforme al artículo 37 del Decreto 10/2021 de la Comunitat Valenciana, el incumplimiento de las normas de régimen interior que altere la convivencia, la seguridad o la integridad de otros clientes o del personal es causa suficiente para la resolución del contrato de alojamiento y el desalojo del establecimiento, pudiendo recabarse el auxilio de la autoridad. La dirección se reserva el derecho de admisión conforme a criterios objetivos y sin discriminación alguna.",
+        "subapartados": []
+      },
+      {
+        "titulo": "OBLIGACIONES DEL USUARIO DE SERVICIOS TURÍSTICOS",
+        "texto": "",
+        "subapartados": [
+          {
+            "titulo": "(Artículo 17, Ley 15/2018, de 7 de junio, de la Generalitat, de Turismo, Ocio y Hospitalidad de la Comunitat Valenciana)",
+            "texto": "Las personas usuarias de servicios turísticos, sin perjuicio de lo que dispongan las normativas sectoriales de aplicación, tendrán las siguientes obligaciones:\n\na. Respetar las tradiciones y prácticas sociales y culturales de los destinos turísticos, así como su riqueza y valor.\n\nb. Respetar el entorno medioambiental, el patrimonio histórico y cultural y los recursos turísticos.\n\nc. Abonar los servicios contratados, ya sea en el momento de la presentación de la factura o en el tiempo, lugar y forma convenidos, sin que el hecho de presentar una reclamación o queja implique, en ningún caso, la exención de pago.\n\nd. En el caso del servicio turístico de alojamiento, respetar la fecha y horas pactadas de salida del establecimiento, dejando libre la unidad de alojamiento ocupada.\n\ne. Observar las reglas de respeto, educación, convivencia social, indumentaria e higiene para la adecuada utilización de los establecimientos y servicios turísticos.\n\nf. Respetar las instalaciones y equipamientos de los establecimientos y empresas turísticas.\n\ng. Respetar las normas de régimen interior de los establecimientos turísticos, los horarios y las reglas de conducta de los lugares de visita y de realización de actividades turísticas."
+          }
+        ]
+      },
+      {
+        "titulo": "DERECHOS DEL USUARIO DE SERVICIOS TURÍSTICOS",
+        "texto": "",
+        "subapartados": [
+          {
+            "titulo": "(Artículo 17, Ley 15/2018)",
+            "texto": "Las personas usuarias de servicios turísticos, sin perjuicio de lo dispuesto en la legislación general de defensa y protección de los consumidores, tendrán derecho a:\n\na. Recibir de las empresas turísticas información objetiva, veraz y comprensible, completa y previa a su contratación, sobre los servicios que se les oferten, así como sobre el precio final, incluidos los impuestos\n\nb. Obtener los documentos que acrediten los términos de su contratación.\n\nc. Recibir los servicios turísticos en las condiciones ofertadas o pactadas.\n\nd. Disfrutar de espacios, infraestructuras y servicios turísticos accesibles.\n\ne. Acceder libremente a los establecimientos y servicios turísticos en los términos establecidos en las leyes.\n\nf. Que los establecimientos turísticos cumplan la normativa sobre seguridad de sus instalaciones y protección contra incendios, así como la específica en materia turística.\n\ng. Ser informados, de forma clara, sobre las instalaciones o servicios que puedan suponer algún riesgo y de las medidas de seguridad adoptadas.\n\nh. Recibir una factura o justificante de pago del servicio turístico prestado.\n\ni. Formular quejas y reclamaciones y obtener información accesible y veraz sobre el procedimiento de presentación de las mismas.\n\nj. Acudir a fórmulas de arbitraje para la resolución extrajudicial de sus conflictos.\n\nk. Exigir que se exhiban públicamente, en lugar de fácil visibilidad, los distintivos acreditativos de la clasificación del establecimiento, el aforo y los precios de los servicios ofertados."
+          }
+        ]
+      },
+      {
+        "titulo": "RÉGIMEN JURÍDICO",
+        "texto": "Este establecimiento se somete a las prescripciones de la Ley 15/2018 de Turismo, Ocio y Hospitalidad de la Comunitat Valenciana, al Decreto 10/2021 y a la normativa sectorial que le sea de aplicación.\n\nLa dirección del hotel y nuestro departamento de atención al cliente están a su disposición para atender quejas o sugerencias durante la estancia. No se admitirán quejas formuladas con posterioridad a la salida del establecimiento.\n\n**LA DIRECCIÓN HOTEL TRES ANCLAS** EL MARELLS SA — Carrer de la Valldigna, 11 — 46730 Playa de Gandia (Valencia)",
+        "subapartados": []
+      }
+    ]
+  }
+}
