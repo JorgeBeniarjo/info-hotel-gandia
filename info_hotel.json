@@ -1370,7 +1370,106 @@
     "masajes": "Masaje Relajante (20') 25 € · Masaje Clasico (30') 35 € · Masaje Localizado (40') 45 €",
     "pistas": "Pista Pádel Cristal (90 min): alojados 18 €, no alojados 26 € · Pista Tenis Muro (60 min): alojados 10 €, no alojados 12 € · Luz desde las 20:00: +4 €"
   },
-  "ofertas": [],
+  "ofertas": [
+    {
+      "temporada": 2027,
+      "tipo": "Tarifa",
+      "nombre": "No reembolsable web",
+      "codigo": "",
+      "condiciones": "**Descuento:** 20 % · **Canal:** solo web · **Reservar con al menos** 15 días de antelación\n\n**Fechas:** toda la temporada (12/03 – 12/10/2027): mínimo 2 noches\n\n**Cancelación:** la de «Tarifa no reembolsable»\n\n**No se suma con:** Semiflexible web −12 %, Semiflexible web −15 %, Promoción Senior (SEN26), Tarifa Relax"
+    },
+    {
+      "temporada": 2027,
+      "tipo": "Tarifa",
+      "nombre": "Semiflexible web −12 %",
+      "codigo": "",
+      "condiciones": "**Descuento:** 12 % · **Canal:** solo web · **Reservar con al menos** 20 días de antelación\n\n**Fechas:** toda la temporada (12/03 – 12/10/2027): mínimo 4 noches\n\n**Cancelación:** la de «Tarifa especial web semiflexible»\n\n**No se suma con:** No reembolsable web, Semiflexible web −15 %, Promoción Senior (SEN26), Tarifa Relax"
+    },
+    {
+      "temporada": 2027,
+      "tipo": "Tarifa",
+      "nombre": "Semiflexible web −15 %",
+      "codigo": "",
+      "condiciones": "**Descuento:** 15 % · **Canal:** solo web · **Reservar con al menos** 20 días de antelación\n\n**Fechas:** toda la temporada (12/03 – 12/10/2027): mínimo 7 noches\n\n**Cancelación:** la de «Tarifa especial web semiflexible»\n\n**No se suma con:** No reembolsable web, Semiflexible web −12 %, Promoción Senior (SEN26), Tarifa Relax"
+    },
+    {
+      "temporada": 2027,
+      "tipo": "Tarifa",
+      "nombre": "Tarifa Relax",
+      "codigo": "",
+      "condiciones": "La tarifa normal con agua y vino en las comidas y un acceso diario al centro de relax.\n\n**Canal:** solo web\n\n**Fechas:** del 04/04 al 29/04/2027: mínimo 2 noches\n\n**No se suma con:** No reembolsable web, Semiflexible web −12 %, Semiflexible web −15 %, Promoción Senior (SEN26)"
+    },
+    {
+      "temporada": 2027,
+      "tipo": "Promoción",
+      "nombre": "Parking gratuito",
+      "codigo": "",
+      "condiciones": "Plaza de parking gratis durante la estancia. La estancia mínima cambia según la fecha.\n\n**Canal:** solo web\n\n**Fechas:**\n- desde la apertura (12/03) hasta el 17/06/2027: mínimo 3 noches\n- del 18/06 al 11/09/2027: mínimo 7 noches\n- del 12/09 hasta el final de temporada (12/10/2027): mínimo 3 noches"
+    },
+    {
+      "temporada": 2027,
+      "tipo": "Promoción",
+      "nombre": "Agua y vino gratis",
+      "codigo": "",
+      "condiciones": "Agua y vino gratis en las comidas.\n\n**Canal:** solo web\n\n**Fechas:**\n- desde la apertura (12/03) hasta el 09/06/2027: mínimo 3 noches\n- del 19/09 hasta el final de temporada (12/10/2027): mínimo 3 noches\n\n**No se aplica en:** Semana Santa (del 25/03 al 27/03/2027); 30 de abril (el 30/04/2027); 1 de mayo (el 01/05/2027)"
+    },
+    {
+      "temporada": 2027,
+      "tipo": "Promoción",
+      "nombre": "Promoción Senior",
+      "codigo": "SEN26",
+      "condiciones": "**Descuento:** 15 % · **Canal:** solo web · **Requisitos:** Mínimo 60 años.\n\n**Fechas:**\n- desde la apertura (12/03) hasta el 27/05/2027\n- del 19/09 hasta el final de temporada (12/10/2027)\n\n**No se aplica en:** Semana Santa (del 25/03 al 27/03/2027); 30 de abril (el 30/04/2027); 1 de mayo (el 01/05/2027)\n\n**No se suma con:** No reembolsable web, Semiflexible web −12 %, Semiflexible web −15 %, Tarifa Relax"
+    },
+    {
+      "temporada": 2027,
+      "tipo": "Restricción de venta",
+      "nombre": "Apartamentos: solo tarifa AP de 4",
+      "codigo": "",
+      "condiciones": "En estas fechas se cierran las tarifas de apartamento de 2 y de 3 personas: el apartamento se vende siempre a la tarifa AP de 4 adultos, vengan las personas que vengan. El resto de fechas hay tarifa AP de 4, de 3 y de 2.\n\n**Habitaciones:** AP\n\n**Fechas:**\n- los viernes y sábados del 28/05 al 30/06/2027\n- del 18/06 al 11/09/2027\n- Semana Santa (del 25/03 al 27/03/2027)\n- 30 de abril (el 30/04/2027)\n- 1 de mayo (el 01/05/2027)"
+    },
+    {
+      "temporada": 2027,
+      "tipo": "Restricción de venta",
+      "nombre": "Habitaciones individuales en verano",
+      "codigo": "",
+      "condiciones": "Se cierra la venta de habitación individual y se ofrece la doble con ocupación mínima de 1 persona.\n\n**Habitaciones:** DBT\n\n**Fechas:** del 01/07 al 28/08/2027"
+    },
+    {
+      "temporada": 2027,
+      "tipo": "Política de cancelación",
+      "nombre": "Tarifa flexible (cancelación gratis)",
+      "codigo": "",
+      "condiciones": "Cancelación gratuita hasta 1 día (24 horas) antes de la fecha de llegada. Si se cancela fuera de plazo, el hotel cargará la primera noche de la reserva en la tarjeta de crédito. En caso de no presentarse, el hotel cargará el 100 % de la estancia. Pago a la llegada al hotel, en el check-in.\n\n**Fechas:** toda la temporada"
+    },
+    {
+      "temporada": 2027,
+      "tipo": "Política de cancelación",
+      "nombre": "Tarifa especial web semiflexible",
+      "codigo": "",
+      "condiciones": "Si se cancela la reserva hasta 3 días antes de la llegada, solo se pierde como penalización el 25 % prepagado en el momento de hacer la reserva. Si se cancela fuera de plazo (con menos de 3 días antes de la llegada), el hotel cargará la primera noche de la reserva en la tarjeta de crédito, más el 25 % prepagado inicialmente. La no presentación en el hotel conlleva el cobro del 100 % de la cantidad restante. Pago a la llegada, en el check-in.\n\n**Fechas:** toda la temporada"
+    },
+    {
+      "temporada": 2027,
+      "tipo": "Política de cancelación",
+      "nombre": "Tarifa no reembolsable",
+      "codigo": "",
+      "condiciones": "Esta tarifa no admite cancelación ni modificación: cancelación con gastos desde el mismo momento de la compra. Pago anticipado: el hotel se reserva el derecho de cobrar por adelantado el 100 % de la estancia en cualquier momento antes de la llegada. Importe a cargar: 100 % de la reserva.\n\n**Fechas:** toda la temporada"
+    },
+    {
+      "temporada": 2027,
+      "tipo": "Política de cancelación",
+      "nombre": "Cancelación en Semana Santa",
+      "codigo": "",
+      "condiciones": "En Semana Santa, para todas las habitaciones, la cancelación es gratuita hasta 5 días antes en agencias y 3 días antes en la web.\n\n**Fechas:** Semana Santa (del 25/03 al 27/03/2027)\n\n**Cancelación gratuita:** hasta 5 días antes en agencias y hasta 3 días antes en la web\n\n**Sustituye en esas fechas a:** Tarifa flexible (cancelación gratis), Tarifa especial web semiflexible"
+    },
+    {
+      "temporada": 2027,
+      "tipo": "Política de cancelación",
+      "nombre": "Cancelación de apartamentos en julio y agosto",
+      "codigo": "",
+      "condiciones": "En los apartamentos, durante julio y agosto, la cancelación es gratuita hasta 7 días antes en agencias y 5 días antes en la web.\n\n**Habitaciones:** AP\n\n**Fechas:** del 01/07 al 31/08/2027\n\n**Cancelación gratuita:** hasta 7 días antes en agencias y hasta 5 días antes en la web\n\n**Sustituye en esas fechas a:** Tarifa flexible (cancelación gratis), Tarifa especial web semiflexible"
+    }
+  ],
   "web": {
     "version": 1,
     "horarios": {
