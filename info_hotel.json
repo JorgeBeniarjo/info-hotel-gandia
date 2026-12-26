@@ -1,6 +1,6 @@
 {
   "hotel": "Hotel Tres Anclas (Gandía)",
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-26",
   "guia": [
     {
       "tema": "[DATOS CLAVE DEL HOTEL]",
@@ -1370,6 +1370,7 @@
     "masajes": "Masaje Relajante (20') 25 € · Masaje Clasico (30') 35 € · Masaje Localizado (40') 45 €",
     "pistas": "Pista Pádel Cristal (90 min): alojados 18 €, no alojados 26 € · Pista Tenis Muro (60 min): alojados 10 €, no alojados 12 € · Luz desde las 20:00: +4 €"
   },
+  "ofertas": [],
   "web": {
     "version": 1,
     "horarios": {
