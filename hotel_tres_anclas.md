@@ -1,5 +1,5 @@
 # Guía de Información: Hotel Tres Anclas (Gandía)
-> Última actualización: 26/12/2026
+> Última actualización: 28/12/2026
 > Este documento tiene cuatro secciones: **Guía del hotel**, **Preguntas frecuentes (web)**, **Reglamento de Régimen Interior** y **Ofertas y condiciones de venta**. Cada una se publica también sola: https://raw.githubusercontent.com/JorgeBeniarjo/info-hotel-gandia/main/guia.md · https://raw.githubusercontent.com/JorgeBeniarjo/info-hotel-gandia/main/preguntas_frecuentes.md · https://raw.githubusercontent.com/JorgeBeniarjo/info-hotel-gandia/main/reglamento.md · https://raw.githubusercontent.com/JorgeBeniarjo/info-hotel-gandia/main/ofertas.md · y todo en datos: https://raw.githubusercontent.com/JorgeBeniarjo/info-hotel-gandia/main/info_hotel.json
 
 ---
@@ -1090,7 +1090,7 @@ Agua y vino gratis en las comidas.
 
 **Fechas:**
 - desde la apertura (12/03) hasta el 09/06/2027: mínimo 3 noches
-- del 19/09 hasta el final de temporada (12/10/2027): mínimo 3 noches
+- del 20/09 hasta el final de temporada (12/10/2027): mínimo 3 noches
 
 **No se aplica en:** Semana Santa (del 25/03 al 27/03/2027); 30 de abril (el 30/04/2027); 1 de mayo (el 01/05/2027)
 
