@@ -1,6 +1,6 @@
 {
   "hotel": "Hotel Tres Anclas (Gandía)",
-  "actualizado": "2026-12-26",
+  "actualizado": "2026-12-28",
   "guia": [
     {
       "tema": "[DATOS CLAVE DEL HOTEL]",
@@ -1411,7 +1411,7 @@
       "tipo": "Promoción",
       "nombre": "Agua y vino gratis",
       "codigo": "",
-      "condiciones": "Agua y vino gratis en las comidas.\n\n**Canal:** solo web\n\n**Fechas:**\n- desde la apertura (12/03) hasta el 09/06/2027: mínimo 3 noches\n- del 19/09 hasta el final de temporada (12/10/2027): mínimo 3 noches\n\n**No se aplica en:** Semana Santa (del 25/03 al 27/03/2027); 30 de abril (el 30/04/2027); 1 de mayo (el 01/05/2027)"
+      "condiciones": "Agua y vino gratis en las comidas.\n\n**Canal:** solo web\n\n**Fechas:**\n- desde la apertura (12/03) hasta el 09/06/2027: mínimo 3 noches\n- del 20/09 hasta el final de temporada (12/10/2027): mínimo 3 noches\n\n**No se aplica en:** Semana Santa (del 25/03 al 27/03/2027); 30 de abril (el 30/04/2027); 1 de mayo (el 01/05/2027)"
     },
     {
       "temporada": 2027,
