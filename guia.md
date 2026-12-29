@@ -4,12 +4,12 @@
 ---
 
 ### [DATOS CLAVE DEL HOTEL]
-Hotel Tres Anclas | Carrer de la Valldigna 11 | Platja de Gandia 46730 | Tel: +34 962 848 240 (también WhatsApp) | Email: reservas@hoteltresanclas.com | Web: hoteltresanclas.com
+Hotel Tres Anclas | Carrer de la Valldigna 11 | Platja de Gandia 46730 | Tel: +34 962 848 240 (también WhatsApp) | Email: reservas@hoteltresanclas.com | Web: https://www.hoteltresanclas.com
 
 ---
 
 ### [RESUMEN HORARIOS]
-Garantizamos la entrega de las habitaciones a partir de las 16:00h (posible antes según disponibilidad) | Check-out: hasta 12:00h (Late check-out hasta las 18h: 30€ (45€ del 15/06 al 15/09)) | Restaurante: Todos los días: Desayunos 08:30–10:30 · Comidas 13:30–15:30 · Cenas 20:30–22:30 | Cafetería: Todos los días: 10:30–00:00 | Piscina exterior: Todos los días: 10:00–20:30 | Centro de Relax: Lunes: 09:00–14:00 · Martes: 09:00–13:00 · Miércoles: 12:00–14:00 · 15:00–19:00 · Jueves: 09:00–14:00 · 15:00–16:00 · Viernes y sábado: 12:00–14:00 · 15:00–19:00 · Domingo: 10:00–14:00 · 15:00–17:00 (Con reserva previa, sesiones de 45 minutos)
+Garantizamos la entrega de las habitaciones a partir de las 16:00h (posible antes según disponibilidad) | Check-out: hasta 12:00h (Late check-out hasta las 18:00: 30 € (45 € del 15/06 al 15/09)) | Restaurante: Todos los días: Desayunos 08:30–10:30 · Comidas 13:30–15:30 · Cenas 20:30–22:30 | Cafetería: Todos los días: 10:30–00:00 | Piscina exterior: Todos los días: 10:00–20:30 | Centro de Relax: Lunes: 09:00–14:00 · Martes: 09:00–13:00 · Miércoles: 12:00–14:00 · 15:00–19:00 · Jueves: 09:00–14:00 · 15:00–16:00 · Viernes y sábado: 12:00–14:00 · 15:00–19:00 · Domingo: 10:00–14:00 · 15:00–17:00 (Con reserva previa, sesiones de 45 minutos)
 
 ---
 
@@ -19,12 +19,12 @@ Acceso adultos (piscina climatizada + sauna + baño turco + jacuzzi + gimnasio):
 ---
 
 ### ¿En qué fechas está abierto el hotel?
-Temporada del 13 de marzo al 13 de octubre.
+Temporada del 12 de marzo al 12 de octubre de 2027.
 
 ---
 
 ### ¿Cuál es el número de teléfono del hotel?
-34 962 848 240, también disponible por WhatsApp.
++34 962 848 240, también disponible por WhatsApp.
 
 ---
 
@@ -39,22 +39,22 @@ https://www.hoteltresanclas.com
 ---
 
 ### ¿Cómo se puede llegar o contactar?
-El hotel está en Carrer de la Valldigna 11. Teléfono: +34 962 848 240 (también WhatsApp). Email: reservas@hoteltresanclas.com
+En la Playa de Gandia, Carrer de la Valldigna 11, a 270 metros de la Playa Nord (4 minutos andando), en la zona más tranquila de la playa. Teléfono: +34 962 848 240 (también WhatsApp). Email: reservas@hoteltresanclas.com
 
 ---
 
 ### ¿Dónde está ubicado el hotel?
-En la Playa de Gandia, Carrer de la Valldigna 11, a 100 metros de la Playa Nord.
+En la Playa de Gandia, Carrer de la Valldigna 11, a 270 metros de la Playa Nord (4 minutos andando), en la zona más tranquila de la playa.
 
 ---
 
 ### ¿Cuál es el horario de check-in?
-La entrega de habitación se garantiza a partir de las 16:00h. Puede ser antes según disponibilidad. No hay check-in temprano de pago.
+El check-in se puede hacer en cualquier momento, pero la entrega de la habitación se garantiza a partir de las 16:00. Puede ser antes, según disponibilidad. No hay check-in temprano de pago.
 
 ---
 
 ### ¿Cuál es el horario de check-out?
-Hasta las 12:00h. Late check-out hasta las 18h: 30€ (45€ del 15/06 al 15/09), sujeto a disponibilidad. Se puede pedir desde la app del hotel.
+Hasta las 12:00h. Con late check-out, bajo disponibilidad, puedes dejar la habitación hasta las 18:00 por 30 € (45 € del 15/06 al 15/09). Se puede pedir en recepción o desde la app del hotel.
 
 ---
 
@@ -69,7 +69,12 @@ Todos los días: Desayunos 08:30–10:30 · Comidas 13:30–15:30 · Cenas 20:30
 ---
 
 ### ¿Qué tipos de habitaciones ofrece el hotel?
-Habitaciones Dobles Terraza, Habitaciones Dobles Vista Mar, Estudios Familiares y Apartamentos. Todas con terraza privada, TV con Chromecast, aire acondicionado, calefacción, caja fuerte gratuita y secador de pelo.
+Habitaciones Dobles Terraza, Habitaciones Dobles Vista Mar, Estudios Familiares y Apartamentos.
+
+---
+
+### ¿Qué comodidades incluyen todas las habitaciones?
+Todas tienen terraza privada, TV con Chromecast, aire acondicionado, calefacción, Wi-Fi gratuito, caja fuerte electrónica gratuita y secador de pelo.
 
 ---
 
@@ -84,12 +89,12 @@ Bebé: 0-2 años. Niño: 3-12 años. Adulto: 13 años en adelante.
 ---
 
 ### ¿Todas las habitaciones tienen nevera?
-Si, todas nuestras habitaciones cuentan con nevera.
+Sí. Las habitaciones dobles (terraza y vista mar) tienen mini-nevera; los estudios familiares y los apartamentos, nevera.
 
 ---
 
 ### ¿Los Estudios Familiares y Apartamentos tienen cocina?
-Sí, cocina americana con nevera, microondas y fogones, equipada con vajilla completa (platos, cubiertos, vasos, olla, sartén, etc.).
+Sí, cocina americana con nevera, microondas y fogones eléctricos, equipada con vajilla y utensilios (platos, cubiertos, vasos, olla, sartén, etc.). Las habitaciones dobles no tienen cocina.
 
 ---
 
@@ -99,12 +104,12 @@ Sí. El salón incluye un sofá cama de matrimonio.
 ---
 
 ### ¿Se pueden pedir cunas?
-Sí, cunas gratuitas bajo petición (el bebé cuenta en la capacidad total de la habitación).
+Sí, las cunas son gratuitas y se piden al hotel. El bebé cuenta en la capacidad de la habitación, así que según el número de personas hará falta un tipo u otro.
 
 ---
 
 ### ¿Se pueden pedir camas supletorias?
-Sí, abonando la tarifa correspondiente y respetando la ocupación máxima.
+Sí, para niños en las habitaciones dobles terraza y vista mar, abonando la tarifa correspondiente y respetando la ocupación máxima de cada tipo de habitación.
 
 ---
 
@@ -129,7 +134,7 @@ Hay algunas, pero no se puede garantizar con antelación. Se asigna bajo disponi
 ---
 
 ### ¿Hay habitaciones adaptadas para personas con movilidad reducida?
-No hay habitaciones específicamente adaptadas.
+No hay habitaciones específicamente adaptadas. Algunas tienen plato de ducha, pero no se pueden garantizar con antelación.
 
 ---
 
@@ -164,7 +169,7 @@ Sí. Se puede comprar en el hotel por 2 €.
 ---
 
 ### ¿Se necesita reserva para el Centro de Relax?
-Sí, por aforo limitado de 10 personas. Se recomienda reservar previamente, preferiblemente a través de la app oficial del hotel, donde se ven las sesiones libres de cada día.
+Sí, por aforo limitado: 10 personas. Se recomienda reservar previamente, preferiblemente a través de la app oficial del hotel, donde se ven las sesiones libres de cada día.
 
 ---
 
@@ -178,23 +183,13 @@ Todos los días: 10:00–20:30. No está climatizada. Dispone de hamacas y servi
 
 ---
 
-### ¿El acceso a la piscina climatizada tiene coste?
-Sí, el Centro de Relax tiene tarifa adicional (6 €/hora adulto, 2,50 €/hora niño).
-
----
-
 ### ¿Qué instalaciones deportivas hay?
 Gimnasio (de pago), pistas de tenis y pádel.
 
 ---
 
 ### ¿Las pistas deportivas están disponibles?
-No. Actualmente están fuera de servicio por mejora en las instalaciones.
-
----
-
-### ¿Cuándo vuelven a estar disponibles las pistas deportivas?
-No se ha especificado fecha de reapertura. Consultar con recepción.
+Sí: Pista Pádel Cristal y Pista Tenis Muro. Horario: 09:00–22:00. Se reservan en recepción o desde la app del hotel.
 
 ---
 
@@ -204,7 +199,7 @@ Alojamiento y Desayuno, Media Pensión (desayuno + comida O cena, a elegir al ha
 ---
 
 ### ¿Las bebidas están incluidas en el buffet?
-No, salvo en promociones especiales de la web oficial.
+No, tampoco en pensión completa, salvo con la promoción de agua y vino gratis de la web oficial, si se cumplen sus condiciones.
 
 ---
 
@@ -229,17 +224,17 @@ Sí, pero se cambia para toda la estancia, no para días sueltos.
 ---
 
 ### ¿Cuánto cuestan los suplementos de régimen?
-De Alojamiento y Desayuno a Media Pensión: adultos 9€/noche, niños 6€/noche. De Media Pensión a Pensión completa: adultos 9€/noche, niños 6€/noche. De Alojamiento y Desayuno a Pensión Completa: adultos 14€/noche, niños 8€/noche.
+De Alojamiento y Desayuno a Media Pensión: adultos 9 €/noche, niños 6 €/noche. De Alojamiento y Desayuno a Pensión Completa: adultos 16 €/noche, niños 8 €/noche. De Media Pensión a Pensión Completa: adultos 9 €/noche, niños 6 €/noche.
 
 ---
 
 ### ¿Se ofrecen menús vegetarianos o para celíacos?
-No hay menús específicos. Hay información detallada de alérgenos a través de una app-web. El personal puede orientar sobre opciones.
+No preparamos menús específicos, pero el buffet es variado y tiene opciones para vegetarianos, celíacos y diabéticos. Para celíacos hay productos sin gluten, sobre todo en el desayuno; en la comida y la cena hay pan sin gluten y platos aptos. Si lo necesitas, avisa al personal: podemos sacarte el plato directamente de la cocina para evitar la contaminación de las bandejas y pinzas del buffet. Puedes consultar los alérgenos de cada plato en nuestra web de alérgenos: https://www.fichatec.com/public/carta-digital/2033-elmarellssa/
 
 ---
 
 ### ¿Se pueden solicitar picnics?
-Sí, solicitándolos antes de las 20:00h del día anterior.
+Sí, pidiéndolos en recepción antes de las 20:00 del día anterior.
 
 ---
 
@@ -254,12 +249,12 @@ No, salvo en caso de enfermedad.
 ---
 
 ### ¿Qué restricciones hay en el restaurante?
-En cenas: no se puede entrar con bañador o bikini.
+En el restaurante no se puede entrar nunca descalzo ni mojado. En las cenas tampoco se puede entrar en bañador o bikini, ni sin camiseta.
 
 ---
 
 ### ¿Hay desayuno temprano?
-Sí. Hay servicio de desayuno frío para huéspedes que salen pronto. Debe solicitarse el día anterior antes de las 20:00h.
+Sí. Hay servicio de desayuno frío para huéspedes que salen pronto. Se pide en recepción antes de las 20:00 del día anterior.
 
 ---
 
@@ -288,7 +283,7 @@ Sí.
 ---
 
 ### ¿Se puede dejar el coche tras el check-out?
-No. El parking debe dejarse libres a las 12:00h, igual que las habitaciones.
+La plaza de parking debe quedar libre a la misma hora que la habitación: 12:00h. Para dejar el coche más tiempo hay que pedir en recepción un late check-out del parking: cuesta el 50 % de la tarifa del día y depende de la disponibilidad. Si no se ha pedido y el coche no se retira a su hora, se cobra una penalización de 50 €.
 
 ---
 
@@ -351,7 +346,7 @@ Excepciones: En Semana Santa, para todas las habitaciones, la cancelación es gr
 ---
 
 ### ¿Se puede modificar una reserva?
-Sí, salvo las tarifas No Reembolsables. Modificar en el apartado 'Mis reservas' de la web, o contactando por teléfono, WhatsApp o email.
+Sí, salvo las tarifas No Reembolsables. Puedes hacerlo en el apartado «Mis reservas» de la web, o por teléfono o WhatsApp (+34 962 848 240) o por correo (reservas@hoteltresanclas.com).
 
 ---
 
@@ -360,7 +355,7 @@ No, no se puede.
 
 ---
 
-### ¿Qué formas de pago se aceptan?
+### ¿Qué formas de pago se aceptan? ¿Hay límite en efectivo?
 Tarjetas de crédito (excepto American Express) y efectivo hasta 999,99€.
 
 ---
@@ -371,7 +366,7 @@ No. Excepción: perros guía para personas con discapacidad visual, que tienen d
 ---
 
 ### ¿Se permite fumar?
-No, está totalmente prohibido en todas las áreas, incluidas las terrazas.
+No, está totalmente prohibido en todo el hotel, incluidas las habitaciones y sus terrazas.
 
 ---
 
@@ -381,7 +376,7 @@ Sí. Gratuito en todas las instalaciones. La señal permite reproducción en Chr
 ---
 
 ### ¿Hay consigna de equipajes?
-Sí, sin límite de tiempo.
+Sí, puedes dejar el equipaje el tiempo que necesites.
 
 ---
 
@@ -396,7 +391,7 @@ Sí, servicio de lavandería y planchado, con tarifa por prenda.
 ---
 
 ### ¿Qué salas de reuniones hay?
-Salón Els Marells: 60 personas, con proyector y megafonía. Salón Valencia: 100 personas, con baños independientes y megafonía. Ambos con mesas y sillas. Alquilables con o sin alojamiento. Los grupos alojados suelen tener la sala gratuita, consultar.
+Salón Els Marells: 60 personas, con proyector y megafonía. Salón Valencia: 100 personas, con baños independientes y megafonía. Ambos con mesas y sillas. Se alquilan con o sin alojamiento. Los grupos alojados suelen tener la sala gratuita, consultar.
 
 ---
 
@@ -416,12 +411,12 @@ Sí. Hay equipo de animación en temporada alta.
 ---
 
 ### ¿Qué animación hay para adultos?
-Aquagym, waterpolo, aquadance, tenis, pádel, fútbol, música en vivo, shows de magia, bingo y muchas más actividades.
+Actividades de día y de noche, en temporada alta: aquagym, waterpolo, aquadance, tenis, pádel, fútbol, música en vivo, shows de magia, bingo y muchas más.
 
 ---
 
 ### ¿Qué animación hay para niños?
-MiniClub en temporada alta: talleres de pintura, juegos de agua, papiroflexia, minidisco con las mascotas Bruno y Lola.
+El Miniclub y la animación infantil funcionan en temporada alta, durante las vacaciones escolares: aproximadamente desde el 23 de junio hasta que empieza el colegio en septiembre. Hay talleres de pintura, juegos de agua, papiroflexia y minidisco con las mascotas Bruno y Lola. El horario orientativo es de 10:00 a 13:00 y de 17:00 a 20:00. Fuera de esas fechas puede haber aperturas puntuales. Consulta en recepción el programa de cada día.
 
 ---
 
@@ -446,7 +441,7 @@ La recepción está atendida las 24 horas: por la noche siempre hay un recepcion
 ---
 
 ### ¿El hotel tiene hora de silencio nocturno?
-A partir de las 00:00h debe haber silencio total.
+A partir de las 00:00 debe haber silencio total.
 
 ---
 
@@ -456,7 +451,7 @@ En zonas comunes sí, en habitaciones no.
 ---
 
 ### ¿Se pueden imprimir documentos?
-Sí, en recepción, enviando previamente el documento por email. Es gratuito.
+Sí, en recepción y gratis, enviando antes el documento por email.
 
 ---
 
@@ -476,12 +471,12 @@ Sí.
 ---
 
 ### ¿Qué horario tiene la limpieza de habitaciones?
-Diaria, de 8:30 a 16:00h.
+Todos los días, de 8:30 a 16:00. Si prefieres una hora concreta, puedes sugerirla en recepción: haremos lo posible por tenerla en cuenta, aunque depende de la carga de trabajo del día y no se puede garantizar.
 
 ---
 
 ### ¿Se puede solicitar limpieza a horas especiales?
-Se puede sugerir en recepción una hora preferida dentro del horario de limpieza (8:30 a 16:00h). Se intenta respetar, pero depende de la carga de trabajo del día, así que no se puede garantizar.
+Todos los días, de 8:30 a 16:00. Si prefieres una hora concreta, puedes sugerirla en recepción: haremos lo posible por tenerla en cuenta, aunque depende de la carga de trabajo del día y no se puede garantizar.
 
 ---
 
@@ -536,7 +531,7 @@ Sí, junto al hotel está la parada 19 (Final de Playa) del autobús urbano L2 d
 ---
 
 ### ¿Qué playas hay cerca del hotel?
-Playa Nord (100m, bandera azul, arena blanca, deportes náuticos, chiringuitos, duchas, sombrillas y hamacas de alquiler), L'Ahuir (500m, virgen, con dunas), Venecia y Rafalcaid.
+Playa Nord (a 270 metros, 4 minutos andando; bandera azul, arena blanca, deportes náuticos, chiringuitos, duchas, sombrillas y hamacas de alquiler), L'Ahuir (500m, virgen, con dunas), Venecia y Rafalcaid.
 
 ---
 
@@ -655,21 +650,6 @@ Si hay disponibilidad, con posible recargo.
 
 ---
 
-### ¿La pensión completa incluye bebidas?
-No por defecto. Solo con la promoción específica de agua y vino en temporada baja.
-
----
-
-### ¿Se puede contratar catering externo para eventos en las salas?
-No, el catering debe gestionarse a través del hotel.
-
----
-
-### ¿Cuál es el límite de pago en efectivo?
-999,99€.
-
----
-
 ### ¿Qué hacen si hay urgencia médica?
 Llamar al 112.
 
@@ -677,11 +657,6 @@ Llamar al 112.
 
 ### ¿Hay zona infantil en la piscina exterior?
 Sí. Hay piscina diferenciada para niños y adultos.
-
----
-
-### ¿Hay soco rrista en la piscina?
-Sí, en temporada alta y en horarios concretos.
 
 ---
 
@@ -701,7 +676,7 @@ No.
 ---
 
 ### ¿Hay minibar en las habitaciones?
-Todas nuestras habitaciones cuentan con nevera.
+No hay minibar, pero todas tienen nevera o mini-nevera.
 
 ---
 
@@ -725,8 +700,8 @@ No. El aforo máximo es de 10 personas.
 
 ---
 
-### ¿Cuánto cuestan las pistas de tenis y pádel cuando estén disponibles?
-Pista Pádel Cristal (90 min): alojados 18 €, no alojados 26 € · Pista Tenis Muro (60 min): alojados 10 €, no alojados 12 € · Luz desde las 20:00: +4 €. Actualmente fuera de servicio.
+### ¿Cuánto cuestan las pistas de tenis y pádel?
+Pista Pádel Cristal (90 min): alojados 18 €, no alojados 26 € · Pista Tenis Muro (60 min): alojados 10 €, no alojados 12 € · Luz desde las 20:00: +4 €. Horario: 09:00–22:00.
 
 ---
 
