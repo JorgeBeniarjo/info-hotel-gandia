@@ -1,7 +1,7 @@
 # Reglamento de Régimen Interior: Hotel Tres Anclas (Gandía)
-> Última actualización: 23/12/2026
+> Última actualización: 29/12/2026
 
-> HOTEL TRES ANCLAS · H *** — MODALIDAD PLAYA · Nº registro turístico: CV H00858 V · Revisado: 23/12/2026
+> HOTEL TRES ANCLAS · H *** — MODALIDAD PLAYA · Nº registro turístico: CV H00858 V · Revisado: 29/12/2026
 
 ## DISPOSICIONES GENERALES
 
@@ -32,19 +32,19 @@ Toda persona que acceda a **HOTEL TRES ANCLAS** está obligada a cumplir las dis
 - La recepción podrá solicitar, en el momento del registro, una tarjeta de crédito por reserva como garantía para cubrir cualquier cargo extra que se realice durante la estancia.
 - Si el cliente tiene contratada su estancia y servicios a través de una agencia con la que el hotel no tiene crédito, y su reserva no ha sido abonada previamente a su llegada, el hotel se reserva el derecho de admisión, salvo que el cliente garantice el pago mediante tarjeta de crédito o efectivo.
 - Con independencia de que se haya pactado o no el abono por adelantado de la estancia, el establecimiento podrá exigir, en cualquier momento, previa presentación de la correspondiente factura, el abono de los servicios prestados.
-- El importe de la estancia se abona en el momento de la entrada. Si durante la estancia se generan cargos pendientes de abono (por ejemplo, consumos en restaurante u otros servicios), el hotel podrá cargarlos a la tarjeta facilitada como garantía el día previo a la salida del cliente.
+- El importe de la estancia se abona en el momento de la entrada, y los demás servicios, en el momento de consumirlos: no se hacen cargos a la habitación. Si por cualquier motivo quedara algún importe pendiente de pago, el hotel podrá cobrarlo en la tarjeta facilitada como garantía.
 - No se aceptan talones ni cheques personales.
 - Este establecimiento tiene hojas de reclamaciones a disposición de los clientes que las soliciten.
 
 ## HABITACIONES
 
-- La hora máxima de salida de la habitación es a las 12:00 h del mediodía. En caso de no cumplir esta norma, se podrá cargar un día más de estancia, según el artículo 12 del Decreto 10/2021 de 22 de enero. Si desea ampliar su estancia, deberá comunicarlo en recepción con antelación; se le informará de las tarifas de late check out.
+- La hora máxima de salida de la habitación es a las 12:00h del mediodía. En caso de no cumplir esta norma, se podrá cargar un día más de estancia, según el artículo 12 del Decreto 10/2021 de 22 de enero. Si desea ampliar su estancia, deberá comunicarlo en recepción con antelación; se le informará de las tarifas de late check out.
 
 ### Daños y limpieza extraordinaria
 El cliente es responsable de los daños o desperfectos causados en la habitación o instalaciones por un uso indebido o negligente, así como de la limpieza extraordinaria que resulte necesaria más allá del uso normal. El importe se acreditará mediante presupuesto o factura y podrá cargarse a la tarjeta facilitada como garantía o reclamarse posteriormente. El hotel se reserva el derecho a llevar a cabo las acciones pertinentes por los desperfectos o roturas que se produzcan en el contenido o continente de las habitaciones, así como en las instalaciones del hotel, producidos por el propio huésped.
 
 ### Limpieza de habitaciones
-Por motivos de higiene y salubridad, el personal de limpieza accederá a la habitación al menos una vez cada 3 días, aunque el cliente no lo solicite. Se avisará previamente cuando sea posible. Si al acceder la habitación presenta un nivel de suciedad extraordinario, el hotel podrá repercutir el coste de la limpieza especial necesaria. La limpieza ordinaria de la habitación se realiza diariamente en el horario de 8:30 a 16:00 h.
+Por motivos de higiene y salubridad, el personal de limpieza accederá a la habitación al menos una vez cada 3 días, aunque el cliente no lo solicite. Se avisará previamente cuando sea posible. Si al acceder la habitación presenta un nivel de suciedad extraordinario, el hotel podrá repercutir el coste de la limpieza especial necesaria. La limpieza ordinaria de la habitación se realiza diariamente en el horario de 8:30 a 16:00.
 
 ### Prohibido fumar
 En virtud de la Ley 28/2005, de 26 de diciembre, de medidas sanitarias frente al tabaquismo, ESTÁ PROHIBIDO FUMAR EN TODO EL ESTABLECIMIENTO, incluidas las habitaciones y sus terrazas. El uso de cigarros, cigarrillos electrónicos y cualquier otro dispositivo para fumar no está permitido en el interior. Fumar en la habitación conllevará una tarifa de limpieza especial de 150 €.
@@ -59,7 +59,7 @@ Los objetos olvidados en la habitación tras el check-out se conservarán en el 
 Las toallas de las habitaciones son de uso exclusivo en las mismas. Por razones de estética, se ruega no tender las toallas en la terraza de la habitación.
 
 ### Convivencia y descanso
-Somos un hotel familiar y queremos que todos descansen. Por respeto a los demás huéspedes, se ruega controlar el volumen de la televisión y guardar silencio en pasillos y habitaciones a partir de las 00:00 h. No están permitidas las fiestas ni un número de ocupantes superior al contratado por habitación.
+Somos un hotel familiar y queremos que todos descansen. Por respeto a los demás huéspedes, se ruega controlar el volumen de la televisión y guardar silencio en pasillos y habitaciones a partir de las 00:00. No están permitidas las fiestas ni un número de ocupantes superior al contratado por habitación.
 
 ### Menores
 Los padres, madres o tutores son responsables de la conducta, seguridad y supervisión de los menores a su cargo durante toda la estancia. Por seguridad, no permita que sus hijos utilicen los ascensores si no van acompañados de un adulto.
@@ -67,7 +67,7 @@ Los padres, madres o tutores son responsables de la conducta, seguridad y superv
 ## RESTAURANTE
 
 - La pulsera entregada a su llegada indica el comedor/turno que le corresponde y deberá llevarse puesta para acceder al servicio de restaurante.
-- Para acceder al restaurante/comedor es obligatorio el uso de vestimenta adecuada. No se permite la entrada sin calzado, sin camisa o camiseta, en traje de baño, ni mojado.
+- En el restaurante no se puede entrar nunca descalzo ni mojado. En las cenas tampoco se puede entrar en bañador o bikini, ni sin camiseta.
 - Si por razones de salud necesita seguir una dieta especial, puede hablar con el responsable de recepción o cocina para coordinarlo.
 - No está permitido introducir o sacar alimentos o bebidas del restaurante; en caso de hacerlo, el hotel podrá facturarlos como extras.
 
@@ -85,7 +85,7 @@ Los padres, madres o tutores son responsables de la conducta, seguridad y superv
    8. Está prohibido el uso de la piscina en caso de padecer enfermedad transmisible.
    9. Los niños deben estar vigilados en todo momento por un adulto responsable.
    10. Por respeto y convivencia, no está permitido el uso de aparatos de música o dispositivos que puedan interferir el descanso de otros huéspedes.
-   11. El horario de piscina es de 10:00 a 20:30 h. Fuera de ese horario, el establecimiento no se hace responsable de posibles afecciones derivadas de su uso, debido a los procesos de limpieza y desinfección en horario de cierre.
+   11. El horario de piscina es de 10:00 a 20:30. Fuera de ese horario, el establecimiento no se hace responsable de posibles afecciones derivadas de su uso, debido a los procesos de limpieza y desinfección en horario de cierre.
    12. No está permitido reservar hamacas dejando toallas u objetos personales sin ocuparlas. Si el personal detecta una hamaca desatendida, retirará dichos objetos y los llevará a recepción, donde el cliente podrá recogerlos.
    13. Las instalaciones de piscina son de uso exclusivo de los huéspedes alojados en el establecimiento.
 
@@ -94,7 +94,7 @@ Los padres, madres o tutores son responsables de la conducta, seguridad y superv
 - El hotel dispone de una zona de parking con plazas limitadas para huéspedes. Las tarifas están a disposición en recepción.
 - El hotel no se hace responsable de los desperfectos ocasionados en los vehículos aparcados que no sean producidos por averías o desperfectos del propio parking.
 - Todo vehículo estacionado deberá contar con la identificación correspondiente en recepción; en caso de no poder identificarse, el hotel podrá solicitar su retirada a la autoridad competente, sin hacerse cargo de los gastos derivados.
-- La plaza de parking debe dejarse libre antes de las 12:00 h, igual que la habitación. De lo contrario, se aplicará un suplemento de 50 €.
+- La plaza de parking debe quedar libre a la misma hora que la habitación: 12:00h. Para dejar el coche más tiempo hay que pedir en recepción un late check-out del parking: cuesta el 50 % de la tarifa del día y depende de la disponibilidad. Si no se ha pedido y el coche no se retira a su hora, se cobra una penalización de 50 €.
 
 ## VARIOS
 
