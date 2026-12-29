@@ -1,5 +1,5 @@
 # Ofertas y condiciones de venta: Hotel Tres Anclas (Gandía)
-> Última actualización: 28/12/2026
+> Última actualización: 29/12/2026
 
 ## Temporada 2027 (del 12/03/2027 al 12/10/2027)
 
@@ -44,25 +44,25 @@ La tarifa normal con agua y vino en las comidas y un acceso diario al centro de 
 ### 🎁 Promoción
 
 #### Parking gratuito
-Plaza de parking gratis durante la estancia. La estancia mínima cambia según la fecha.
+Plaza de parking gratis durante la estancia, hasta agotar las 80 plazas (el resto son de pago). La estancia mínima cambia según la fecha de llegada.
 
 **Canal:** solo web
 
 **Fechas:**
 - desde la apertura (12/03) hasta el 17/06/2027: mínimo 3 noches
-- del 18/06 al 11/09/2027: mínimo 7 noches
-- del 12/09 hasta el final de temporada (12/10/2027): mínimo 3 noches
+- del 18/06 al 12/09/2027: mínimo 7 noches
+- del 13/09 hasta el final de temporada (12/10/2027): mínimo 3 noches
 
 #### Agua y vino gratis
 Agua y vino gratis en las comidas.
 
-**Canal:** solo web
+**Canal:** solo web · **Requisitos:** En media pensión o pensión completa.
 
 **Fechas:**
 - desde la apertura (12/03) hasta el 09/06/2027: mínimo 3 noches
 - del 19/09 hasta el final de temporada (12/10/2027): mínimo 3 noches
 
-**No se aplica en:** Semana Santa (del 25/03 al 27/03/2027); 30 de abril (el 30/04/2027); 1 de mayo (el 01/05/2027)
+**No se aplica en:** Semana Santa (del 25/03 al 27/03/2027); 30 de abril (el 30/04/2027); 1 de mayo (el 01/05/2027); Domingo de Pascua (el 28/03/2027); 2 de mayo (el 02/05/2027)
 
 #### Promoción Senior (SEN26)
 **Descuento:** 15 % · **Canal:** solo web · **Requisitos:** Mínimo 60 años.
