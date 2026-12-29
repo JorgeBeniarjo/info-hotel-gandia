@@ -1,6 +1,7 @@
 # Guía de Información: Hotel Tres Anclas (Gandía)
 > Última actualización: 29/12/2026
 > Este documento tiene cuatro secciones: **Guía del hotel**, **Preguntas frecuentes (web)**, **Reglamento de Régimen Interior** y **Ofertas y condiciones de venta**. Cada una se publica también sola: https://raw.githubusercontent.com/JorgeBeniarjo/info-hotel-gandia/main/guia.md · https://raw.githubusercontent.com/JorgeBeniarjo/info-hotel-gandia/main/preguntas_frecuentes.md · https://raw.githubusercontent.com/JorgeBeniarjo/info-hotel-gandia/main/reglamento.md · https://raw.githubusercontent.com/JorgeBeniarjo/info-hotel-gandia/main/ofertas.md · y todo en datos: https://raw.githubusercontent.com/JorgeBeniarjo/info-hotel-gandia/main/info_hotel.json
+> Al final está el **Programa de animación** de la semana, día por día.
 
 ---
 
@@ -1088,4 +1089,10 @@ En los apartamentos, durante julio y agosto, la cancelación es gratuita hasta 7
 **Cancelación gratuita:** hasta 7 días antes en agencias y hasta 5 días antes en la web
 
 **Sustituye en esas fechas a:** Tarifa flexible (cancelación gratis), Tarifa especial web semiflexible
+
+---
+
+## Programa de animación
+
+El hotel está cerrado. La animación vuelve el 12 de marzo de 2027.
 
