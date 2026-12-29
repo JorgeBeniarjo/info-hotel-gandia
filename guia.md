@@ -1,5 +1,5 @@
 # Guía del hotel: Hotel Tres Anclas (Gandía)
-> Última actualización: 24/12/2026
+> Última actualización: 29/12/2026
 
 ---
 
@@ -269,7 +269,11 @@ Sí. El parking es de pago en general. Gratuito bajo condiciones promocionales e
 ---
 
 ### ¿Cuándo es gratuito el parking?
-En reservas directas en la web oficial, con un límite de 80 plazas y estas estancias mínimas: Del 13/03 al 19/06: mínimo 3 noches. Del 20/06 al 06/09: mínimo 7 noches. Del 07/09 a fin de temporada: mínimo 3 noches.
+En reservas directas en la web oficial, según la fecha de llegada.
+Parking gratuito: solo web. Plaza de parking gratis durante la estancia, hasta agotar las 80 plazas (el resto son de pago). La estancia mínima cambia según la fecha de llegada.
+- Del 12 de marzo al 17 de junio de 2027: estancia mínima de 3 noches
+- Del 18 de junio al 12 de septiembre de 2027: estancia mínima de 7 noches
+- Del 13 de septiembre hasta final de temporada (12 de octubre de 2027): estancia mínima de 3 noches
 
 ---
 
@@ -294,27 +298,55 @@ Las plazas son por disponibilidad a la llegada. Si está disponible, se añade a
 ---
 
 ### ¿Qué promociones exclusivas tiene la web oficial?
-Cancelación gratuita hasta el día anterior al mediodía, parking gratuito según estancia mínima, agua y vino incluidos en comidas (temporada baja con condiciones), recarga de coche eléctrico gratuita, obsequio de bienvenida (agua en Dobles Terraza y Estudios; agua y vino en Vista Mar y Apartamentos).
+Cancelación gratuita con la tarifa flexible, parking gratuito según estancia mínima, agua y vino incluidos en comidas (temporada baja con condiciones), recarga de coche eléctrico gratuita, obsequio de bienvenida (agua en Dobles Terraza y Estudios; agua y vino en Vista Mar y Apartamentos).
 
 ---
 
 ### ¿Hay descuento por reserva anticipada?
-Sí, hasta un 20% reservando con 15 días de antelación (tarifa no reembolsable, estancias de 2 noches o más).
+Sí, en la web oficial.
+
+No reembolsable web: 20 % de descuento · solo web · reservando con al menos 15 días de antelación.
+- Del 12 de marzo hasta final de temporada (12 de octubre de 2027): estancia mínima de 2 noches
+
+Semiflexible web −12 %: 12 % de descuento · solo web · reservando con al menos 20 días de antelación.
+- Del 12 de marzo hasta final de temporada (12 de octubre de 2027): estancia mínima de 4 noches
+
+Semiflexible web −15 %: 15 % de descuento · solo web · reservando con al menos 20 días de antelación.
+- Del 12 de marzo hasta final de temporada (12 de octubre de 2027): estancia mínima de 7 noches
 
 ---
 
 ### ¿Hay descuento en pensión completa?
-Sí, hasta el 15% en estancias de 4 noches o más, pagando el 25% al reservar.
+Sí, los de la web oficial, pagando una parte al reservar.
+
+Semiflexible web −12 %: 12 % de descuento · solo web · reservando con al menos 20 días de antelación.
+- Del 12 de marzo hasta final de temporada (12 de octubre de 2027): estancia mínima de 4 noches
+
+Semiflexible web −15 %: 15 % de descuento · solo web · reservando con al menos 20 días de antelación.
+- Del 12 de marzo hasta final de temporada (12 de octubre de 2027): estancia mínima de 7 noches
+
+Cancelación: Si se cancela la reserva hasta 3 días antes de la llegada, solo se pierde como penalización el 25 % prepagado en el momento de hacer la reserva. Si se cancela fuera de plazo (con menos de 3 días antes de la llegada), el hotel cargará la primera noche de la reserva en la tarjeta de crédito, más el 25 % prepagado inicialmente. La no presentación en el hotel conlleva el cobro del 100 % de la cantidad restante. Pago a la llegada, en el check-in.
 
 ---
 
 ### ¿Cuándo es válida la promoción de agua y vino gratis?
-Solo para estancias de 3 noches consecutivas en media pensión o pensión completa, dentro de estos periodos: del 13/03 al 10/06 (excepto 2-5 de abril y 1-3 de mayo) y del 21/09 hasta fin de temporada.
+En reservas directas en la web oficial, según la fecha de llegada.
+Agua y vino gratis: solo web · En media pensión o pensión completa. Agua y vino gratis en las comidas.
+- Del 12 de marzo al 9 de junio de 2027 (excepto del 25 al 28 de marzo y del 30 de abril al 2 de mayo): estancia mínima de 3 noches
+- Del 19 de septiembre hasta final de temporada (12 de octubre de 2027): estancia mínima de 3 noches
 
 ---
 
 ### ¿Se puede cancelar una reserva?
-Depende de la tarifa. La reserva en la web oficial con tarifa flexible permite cancelación gratuita hasta el día anterior al mediodía. Las tarifas no reembolsables no permiten cancelación ni modificación.
+Depende de la tarifa.
+
+Tarifa flexible: Cancelación gratuita hasta 1 día (24 horas) antes de la fecha de llegada. Si se cancela fuera de plazo, el hotel cargará la primera noche de la reserva en la tarjeta de crédito. En caso de no presentarse, el hotel cargará el 100 % de la estancia. Pago a la llegada al hotel, en el check-in.
+
+Tarifa semiflexible: Si se cancela la reserva hasta 3 días antes de la llegada, solo se pierde como penalización el 25 % prepagado en el momento de hacer la reserva. Si se cancela fuera de plazo (con menos de 3 días antes de la llegada), el hotel cargará la primera noche de la reserva en la tarjeta de crédito, más el 25 % prepagado inicialmente. La no presentación en el hotel conlleva el cobro del 100 % de la cantidad restante. Pago a la llegada, en el check-in.
+
+Tarifa no reembolsable: Esta tarifa no admite cancelación ni modificación: cancelación con gastos desde el mismo momento de la compra. Pago anticipado: el hotel se reserva el derecho de cobrar por adelantado el 100 % de la estancia en cualquier momento antes de la llegada. Importe a cargar: 100 % de la reserva.
+
+Excepciones: En Semana Santa, para todas las habitaciones, la cancelación es gratuita hasta 5 días antes en agencias y 3 días antes en la web. En los apartamentos, durante julio y agosto, la cancelación es gratuita hasta 7 días antes en agencias y 5 días antes en la web.
 
 ---
 
