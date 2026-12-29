@@ -1979,6 +1979,11 @@
         "fechas": "<ul><li>Del 1 de julio al 31 de agosto de 2027</li></ul>",
         "texto": "<p>En los apartamentos, durante julio y agosto, la cancelación es gratuita hasta 7 días antes en agencias y 5 días antes en la web.</p>"
       }
+    },
+    "animacion": {
+      "frase": "<p class=\"h3a-anim-frase\">El hotel está cerrado. La animación vuelve el 12 de marzo de 2027.</p>",
+      "aviso": "",
+      "dias": []
     }
   }
 }
